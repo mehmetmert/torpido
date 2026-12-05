@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "generatedAt": "2026-12-05T20:42:39.538Z",
+ "areas": [
+  {
+   "id": "anayasa",
+   "en": "Constitutional & administrative",
+   "tr": "Anayasa ve idare"
+  },
+  {
+   "id": "ceza",
+   "en": "Criminal",
+   "tr": "Ceza"
+  },
+  {
+   "id": "medeni",
+   "en": "Civil & obligations",
+   "tr": "Medeni ve borçlar"
+  },
+  {
+   "id": "usul",
+   "en": "Procedure & enforcement",
+   "tr": "Usul ve icra"
+  },
+  {
+   "id": "ticaret",
+   "en": "Commercial",
+   "tr": "Ticaret"
+  },
+  {
+   "id": "deniz",
+   "en": "Maritime",
+   "tr": "Deniz"
+  },
+  {
+   "id": "is",
+   "en": "Labour & social security",
+   "tr": "İş ve sosyal güvenlik"
+  },
+  {
+   "id": "vergi",
+   "en": "Tax",
+   "tr": "Vergi"
+  },
+  {
+   "id": "yargi",
+   "en": "Judiciary & profession",
+   "tr": "Yargı teşkilatı ve meslek"
+  },
+  {
+   "id": "diger",
+   "en": "Other",
+   "tr": "Diğer"
+  }
+ ],
+ "laws": [
+  {
+   "id": "1-5237",
+   "no": "5237",
+   "title": "Türk Ceza Kanunu",
+   "abbr": [
+    "tck"
+   ],
+   "area": "ceza",
+   "meta": {
+    "number": "5237",
+    "accepted": "26/9/2004",
+    "rgDate": "12/10/2004",
+    "rgNo": "25611",
+    "tertip": 5
+   },
+   "articles": 349,
+   "size": 321930,
+   "hash": "e5fe01d5a80ad29f",
+   "updatedAt": "2026-12-05T20:42:39.538Z",
+   "changed": []
+  }
+ ]
+}
