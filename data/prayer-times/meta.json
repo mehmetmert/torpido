@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "asOf": "2026-12-06",
+ "source": "Diyanet İşleri Başkanlığı dini günler takvimi (VERIFY: yayından önce resmî listeyle karşılaştır)",
+ "holyYears": [
+  {
+   "hy": 1448,
+   "start": "2027-02-08",
+   "eid": "2027-03-10",
+   "kurban": "2027-05-16"
+  },
+  {
+   "hy": 1449,
+   "start": "2028-01-28",
+   "eid": "2028-02-26",
+   "kurban": "2028-05-05"
+  },
+  {
+   "hy": 1450,
+   "start": "2029-01-16",
+   "eid": "2029-02-14",
+   "kurban": "2029-04-24"
+  },
+  {
+   "hy": 1451,
+   "start": "2030-01-06",
+   "eid": "2030-02-04",
+   "kurban": "2030-04-13"
+  }
+ ],
+ "provinceAdjust": {},
+ "quotes": []
+}
