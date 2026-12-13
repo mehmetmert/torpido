@@ -1,0 +1,39 @@
+# Herkese açık site deposunda çalışır: Torpido "Yakıt fiyatları" (D-038).
+# Opet API + Petrol Ofisi sayfasından il/ilçe pompa fiyatları → data/fuel/prices.json.
+# Zamlar çoğunlukla gece yarısı (TR) yürürlüğe girer → 00:05 ve 00:35 TR turları + gün içinde 3 saatte bir.
+name: Update fuel prices
+
+on:
+  schedule:
+    - cron: '5 21 * * *'
+    - cron: '35 21 * * *'
+    - cron: '5 0,3,6,9,12,15,18 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data
+  cancel-in-progress: false
+
+jobs:
+  fuel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: node --test scripts/fuel.test.mjs
+      - run: node scripts/fuel.mjs
+      - name: Commit if changed
+        run: |
+          git add data
+          if git diff --cached --quiet; then echo "değişiklik yok"; exit 0; fi
+          git config user.name "data-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "data: fuel $(date -u +%FT%TZ)"
+          git pull --rebase
+          git push
