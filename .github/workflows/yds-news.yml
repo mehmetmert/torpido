@@ -1,0 +1,43 @@
+# Herkese açık site deposunda çalışır: YDS Kampı "Duyurular" (D-038).
+# ÖSYM YDS + YÖKDİL sınav grubu sayfalarından başlık/tarih/bağlantı → data/yds-camp/news.json.
+# ÖSYM resmî sınav takvimi (/Sayfa/SinavTakvimi) → data/yds-camp/exams.json (YDS, e-YDS, YÖKDİL, e-YÖKDİL).
+# ÖSYM duyuruları çoğunlukla mesai saatinde çıkar → hafta içi 08-20 (TR) arası 3 saatte bir, hafta sonu günde bir.
+name: Update YDS news
+
+on:
+  schedule:
+    - cron: '20 5,8,11,14,17 * * 1-5'
+    - cron: '20 9 * * 0,6'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data
+  cancel-in-progress: false
+
+jobs:
+  news:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: node --test scripts/yds-news.test.mjs scripts/yds-exams.test.mjs
+      - run: node scripts/yds-news.mjs
+      # Takvim hata verirse duyurular yine yazılır; app eski takvimle devam eder
+      - run: node scripts/yds-exams.mjs || echo 'takvim atlandı'
+      # Çıkmış sorular arşivi (ÖSYM kitapçık bağlantıları): geçmiş yıllar dosyada kalır, yalnız son iki yıl yeniden çekilir
+      - run: node scripts/yds-news.mjs --booklets || echo 'arşiv atlandı'
+      - name: Commit if changed
+        run: |
+          git add data
+          if git diff --cached --quiet; then echo "değişiklik yok"; exit 0; fi
+          git config user.name "data-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "data: yds news $(date -u +%FT%TZ)"
+          git pull --rebase
+          git push

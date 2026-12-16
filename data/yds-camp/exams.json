@@ -1,0 +1,495 @@
+{
+ "schema": 1,
+ "asOf": "2026-12-16",
+ "source": "https://www.osym.gov.tr/Sayfa/SinavTakvimi",
+ "sessions": [
+  {
+   "id": "2026-eyds-1",
+   "group": "eyds",
+   "label": {
+    "tr": "e-YDS 2026/1 İngilizce",
+    "en": "e-YDS 2026/1 (English)"
+   },
+   "date": "2026-01-24",
+   "apply": {
+    "from": "2026-01-07",
+    "to": "2026-01-15"
+   },
+   "result": "2026-01-24"
+  },
+  {
+   "id": "2026-eyds-2",
+   "group": "eyds",
+   "label": {
+    "tr": "e-YDS 2026/2 İngilizce",
+    "en": "e-YDS 2026/2 (English)"
+   },
+   "date": "2026-02-14",
+   "apply": {
+    "from": "2026-01-28",
+    "to": "2026-02-05"
+   },
+   "result": "2026-02-14"
+  },
+  {
+   "id": "2026-yokdil-1",
+   "group": "yokdil",
+   "label": {
+    "tr": "YÖKDİL 2026/1",
+    "en": "YÖKDİL 2026/1"
+   },
+   "date": "2026-03-08",
+   "apply": {
+    "from": "2026-01-21",
+    "to": "2026-01-29"
+   },
+   "late": {
+    "from": "2026-02-04",
+    "to": "2026-02-04"
+   },
+   "result": "2026-04-08"
+  },
+  {
+   "id": "2026-yds-1",
+   "group": "yds",
+   "label": {
+    "tr": "YDS 2026/1",
+    "en": "YDS 2026/1"
+   },
+   "date": "2026-04-05",
+   "apply": {
+    "from": "2026-02-18",
+    "to": "2026-02-26"
+   },
+   "late": {
+    "from": "2026-03-04",
+    "to": "2026-03-04"
+   },
+   "result": "2026-04-30"
+  },
+  {
+   "id": "2026-eyds-4",
+   "group": "eyds",
+   "label": {
+    "tr": "e-YDS 2026/4 İngilizce",
+    "en": "e-YDS 2026/4 (English)"
+   },
+   "date": "2026-05-02",
+   "apply": {
+    "from": "2026-04-14",
+    "to": "2026-04-22"
+   },
+   "result": "2026-05-02"
+  },
+  {
+   "id": "2026-eyokdil-1",
+   "group": "eyokdil",
+   "label": {
+    "tr": "e-YÖKDİL 2026/1 Sosyal Bilimler",
+    "en": "e-YÖKDİL 2026/1 Social Sciences"
+   },
+   "date": "2026-05-16",
+   "apply": {
+    "from": "2026-04-29",
+    "to": "2026-05-07"
+   },
+   "result": "2026-05-16"
+  },
+  {
+   "id": "2026-eyokdil-2",
+   "group": "eyokdil",
+   "label": {
+    "tr": "e-YÖKDİL 2026/2 Sağlık Bilimleri",
+    "en": "e-YÖKDİL 2026/2 Health Sciences"
+   },
+   "date": "2026-05-17",
+   "apply": {
+    "from": "2026-04-29",
+    "to": "2026-05-07"
+   },
+   "result": "2026-05-17"
+  },
+  {
+   "id": "2026-eyokdil-3",
+   "group": "eyokdil",
+   "label": {
+    "tr": "e-YÖKDİL 2026/3 Fen Bilimleri",
+    "en": "e-YÖKDİL 2026/3 Science"
+   },
+   "date": "2026-06-06",
+   "apply": {
+    "from": "2026-04-29",
+    "to": "2026-05-20"
+   },
+   "result": "2026-06-06"
+  },
+  {
+   "id": "2026-ydt",
+   "group": "ydt",
+   "label": {
+    "tr": "YDT 2026",
+    "en": "YDT 2026"
+   },
+   "date": "2026-06-21",
+   "apply": {
+    "from": "2026-02-06",
+    "to": "2026-03-02"
+   },
+   "late": {
+    "from": "2026-03-10",
+    "to": "2026-03-12"
+   },
+   "result": "2026-07-21"
+  },
+  {
+   "id": "2026-eyds-6",
+   "group": "eyds",
+   "label": {
+    "tr": "e-YDS 2026/6 İngilizce",
+    "en": "e-YDS 2026/6 (English)"
+   },
+   "date": "2026-06-27",
+   "apply": {
+    "from": "2026-06-10",
+    "to": "2026-06-18"
+   },
+   "result": "2026-06-27"
+  },
+  {
+   "id": "2026-yokdil-2",
+   "group": "yokdil",
+   "label": {
+    "tr": "YÖKDİL 2026/2",
+    "en": "YÖKDİL 2026/2"
+   },
+   "date": "2026-08-09",
+   "apply": {
+    "from": "2026-06-16",
+    "to": "2026-06-24"
+   },
+   "late": {
+    "from": "2026-06-30",
+    "to": "2026-06-30"
+   },
+   "result": "2026-08-20"
+  },
+  {
+   "id": "2026-eyds-9",
+   "group": "eyds",
+   "label": {
+    "tr": "e-YDS 2026/9 İngilizce",
+    "en": "e-YDS 2026/9 (English)"
+   },
+   "date": "2026-08-22",
+   "apply": {
+    "from": "2026-08-05",
+    "to": "2026-08-13"
+   },
+   "result": "2026-08-22"
+  },
+  {
+   "id": "2026-eyds-10",
+   "group": "eyds",
+   "label": {
+    "tr": "e-YDS 2026/10 İngilizce",
+    "en": "e-YDS 2026/10 (English)"
+   },
+   "date": "2026-09-26",
+   "apply": {
+    "from": "2026-09-09",
+    "to": "2026-09-17"
+   },
+   "result": "2026-09-26"
+  },
+  {
+   "id": "2026-eyds-11",
+   "group": "eyds",
+   "label": {
+    "tr": "e-YDS 2026/11 Farsça/İngilizce",
+    "en": "e-YDS 2026/11 (English)"
+   },
+   "date": "2026-10-17",
+   "apply": {
+    "from": "2026-09-30",
+    "to": "2026-10-08"
+   },
+   "result": "2026-10-17"
+  },
+  {
+   "id": "2026-yds-2",
+   "group": "yds",
+   "label": {
+    "tr": "YDS 2026/2",
+    "en": "YDS 2026/2"
+   },
+   "date": "2026-11-22",
+   "apply": {
+    "from": "2026-09-30",
+    "to": "2026-10-08"
+   },
+   "late": {
+    "from": "2026-10-14",
+    "to": "2026-10-14"
+   },
+   "result": "2026-12-08"
+  },
+  {
+   "id": "2026-eyds-12",
+   "group": "eyds",
+   "label": {
+    "tr": "e-YDS 2026/12 İngilizce",
+    "en": "e-YDS 2026/12 (English)"
+   },
+   "date": "2026-12-19",
+   "apply": {
+    "from": "2026-12-02",
+    "to": "2026-12-10"
+   },
+   "result": "2026-12-19"
+  },
+  {
+   "id": "2027-eyds-1",
+   "group": "eyds",
+   "label": {
+    "tr": "e-YDS 2027/1 İngilizce",
+    "en": "e-YDS 2027/1 (English)"
+   },
+   "date": "2027-01-16",
+   "apply": {
+    "from": "2027-01-04",
+    "to": "2027-01-07"
+   },
+   "result": "2027-01-16"
+  },
+  {
+   "id": "2027-eyds-2",
+   "group": "eyds",
+   "label": {
+    "tr": "e-YDS 2027/2 İngilizce",
+    "en": "e-YDS 2027/2 (English)"
+   },
+   "date": "2027-02-06",
+   "apply": {
+    "from": "2027-01-20",
+    "to": "2027-01-28"
+   },
+   "result": "2027-02-06"
+  },
+  {
+   "id": "2027-yokdil-1",
+   "group": "yokdil",
+   "label": {
+    "tr": "YÖKDİL 2027/1",
+    "en": "YÖKDİL 2027/1"
+   },
+   "date": "2027-02-28",
+   "apply": {
+    "from": "2027-01-12",
+    "to": "2027-01-20"
+   },
+   "late": {
+    "from": "2027-01-28",
+    "to": "2027-01-28"
+   },
+   "result": "2027-03-26"
+  },
+  {
+   "id": "2027-yds-1",
+   "group": "yds",
+   "label": {
+    "tr": "YDS 2027/1",
+    "en": "YDS 2027/1"
+   },
+   "date": "2027-03-28",
+   "apply": {
+    "from": "2027-02-03",
+    "to": "2027-02-11"
+   },
+   "late": {
+    "from": "2027-02-18",
+    "to": "2027-02-18"
+   },
+   "result": "2027-04-21"
+  },
+  {
+   "id": "2027-eyds-4",
+   "group": "eyds",
+   "label": {
+    "tr": "e-YDS 2027/4 İngilizce",
+    "en": "e-YDS 2027/4 (English)"
+   },
+   "date": "2027-04-24",
+   "apply": {
+    "from": "2027-04-07",
+    "to": "2027-04-14"
+   },
+   "result": "2027-04-24"
+  },
+  {
+   "id": "2027-eyokdil-1",
+   "group": "eyokdil",
+   "label": {
+    "tr": "e-YÖKDİL 2027/1 Sosyal Bilimler",
+    "en": "e-YÖKDİL 2027/1 Social Sciences"
+   },
+   "date": "2027-05-29",
+   "apply": {
+    "from": "2027-05-04",
+    "to": "2027-05-12"
+   },
+   "result": "2027-05-29"
+  },
+  {
+   "id": "2027-eyokdil-2",
+   "group": "eyokdil",
+   "label": {
+    "tr": "e-YÖKDİL 2027/2 Sağlık Bilimleri",
+    "en": "e-YÖKDİL 2027/2 Health Sciences"
+   },
+   "date": "2027-05-30",
+   "apply": {
+    "from": "2027-05-04",
+    "to": "2027-05-12"
+   },
+   "result": "2027-05-30"
+  },
+  {
+   "id": "2027-eyokdil-3",
+   "group": "eyokdil",
+   "label": {
+    "tr": "e-YÖKDİL 2027/3 Fen Bilimleri",
+    "en": "e-YÖKDİL 2027/3 Science"
+   },
+   "date": "2027-06-05",
+   "apply": {
+    "from": "2027-05-04",
+    "to": "2027-05-27"
+   },
+   "result": "2027-06-05"
+  },
+  {
+   "id": "2027-ydt",
+   "group": "ydt",
+   "label": {
+    "tr": "YDT 2027",
+    "en": "YDT 2027"
+   },
+   "date": "2027-06-20",
+   "apply": {
+    "from": "2027-02-04",
+    "to": "2027-03-02"
+   },
+   "late": {
+    "from": "2027-03-16",
+    "to": "2027-03-18"
+   },
+   "result": "2027-07-21"
+  },
+  {
+   "id": "2027-eyds-6",
+   "group": "eyds",
+   "label": {
+    "tr": "e-YDS 2027/6 İngilizce",
+    "en": "e-YDS 2027/6 (English)"
+   },
+   "date": "2027-06-26",
+   "apply": {
+    "from": "2027-06-09",
+    "to": "2027-06-17"
+   },
+   "result": "2027-06-26"
+  },
+  {
+   "id": "2027-yokdil-2",
+   "group": "yokdil",
+   "label": {
+    "tr": "YÖKDİL 2027/2",
+    "en": "YÖKDİL 2027/2"
+   },
+   "date": "2027-07-25",
+   "apply": {
+    "from": "2027-06-08",
+    "to": "2027-06-16"
+   },
+   "late": {
+    "from": "2027-06-23",
+    "to": "2027-06-23"
+   },
+   "result": "2027-08-13"
+  },
+  {
+   "id": "2027-eyds-9",
+   "group": "eyds",
+   "label": {
+    "tr": "e-YDS 2027/9 İngilizce",
+    "en": "e-YDS 2027/9 (English)"
+   },
+   "date": "2027-08-21",
+   "apply": {
+    "from": "2027-08-04",
+    "to": "2027-08-12"
+   },
+   "result": "2027-08-21"
+  },
+  {
+   "id": "2027-eyds-10",
+   "group": "eyds",
+   "label": {
+    "tr": "e-YDS 2027/10 İngilizce",
+    "en": "e-YDS 2027/10 (English)"
+   },
+   "date": "2027-09-25",
+   "apply": {
+    "from": "2027-09-08",
+    "to": "2027-09-16"
+   },
+   "result": "2027-09-25"
+  },
+  {
+   "id": "2027-eyds-11",
+   "group": "eyds",
+   "label": {
+    "tr": "e-YDS 2027/11 Farsça/İngilizce",
+    "en": "e-YDS 2027/11 (English)"
+   },
+   "date": "2027-10-16",
+   "apply": {
+    "from": "2027-09-29",
+    "to": "2027-10-07"
+   },
+   "result": "2027-10-16"
+  },
+  {
+   "id": "2027-yds-2",
+   "group": "yds",
+   "label": {
+    "tr": "YDS 2027/2",
+    "en": "YDS 2027/2"
+   },
+   "date": "2027-11-21",
+   "apply": {
+    "from": "2027-10-05",
+    "to": "2027-10-13"
+   },
+   "late": {
+    "from": "2027-10-20",
+    "to": "2027-10-20"
+   },
+   "result": "2027-12-10"
+  },
+  {
+   "id": "2027-eyds-12",
+   "group": "eyds",
+   "label": {
+    "tr": "e-YDS 2027/12 İngilizce",
+    "en": "e-YDS 2027/12 (English)"
+   },
+   "date": "2027-12-18",
+   "apply": {
+    "from": "2027-12-01",
+    "to": "2027-12-09"
+   },
+   "result": "2027-12-18"
+  }
+ ]
+}

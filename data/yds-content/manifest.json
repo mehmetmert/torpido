@@ -1,0 +1,14 @@
+{
+ "schema": 1,
+ "v": 202612162037,
+ "files": {
+  "questions": 3023001,
+  "passages": 406218,
+  "lessons": 363493,
+  "words": 2222843,
+  "verbs": 208282,
+  "sources": 1868,
+  "fields": 1746,
+  "meta": 127
+ }
+}
