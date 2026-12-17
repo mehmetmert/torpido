@@ -1,7 +1,19 @@
 {
- "asOf": "2026-12-16T18:51:01.600Z",
+ "asOf": "2026-12-17T19:08:17.577Z",
  "source": "https://www.osym.gov.tr",
  "items": [
+  {
+   "title": "e-YDS 2026/12 (İngilizce) Sınavı İçin Sınav Günü Açık Tutulacak İl/İlçe Nüfus Müdürlükleri",
+   "date": "2026-12-17",
+   "url": "https://www.osym.gov.tr/e-yds-202612-ingilizce-sinavi-icin-sinav-gunu-acik-tutulacak-ililce-nufus-mudurlukleri",
+   "exam": "eyds"
+  },
+  {
+   "title": "e-YDS 2026/12 (İngilizce): Sınava Giriş Belgeleri Erişime Açıldı",
+   "date": "2026-12-17",
+   "url": "https://www.osym.gov.tr/e-yds-202612-ingilizce-sinava-giris-belgeleri-erisime-acildi",
+   "exam": "eyds"
+  },
   {
    "title": "2026-YDS/2: Cevap Kâğıtları ve Aday Cevapları Erişime Açıldı",
    "date": "2026-12-08",
@@ -349,18 +361,6 @@
    "date": "2026-04-28",
    "url": "https://www.osym.gov.tr/eyokdil-20261-ingilizcesosyal-bilimler-basvurularin-alinmasi",
    "exam": "yokdil"
-  },
-  {
-   "title": "2026-YDS/1: Cevap Kâğıtları ve Aday Cevapları Erişime Açıldı",
-   "date": "2026-04-27",
-   "url": "https://www.osym.gov.tr/2026yds1-cevap-kgitlari-ve-aday-cevaplari-erisime-acildi",
-   "exam": "yds"
-  },
-  {
-   "title": "2026-YDS/1: Sınav Sonuçları Açıklandı",
-   "date": "2026-04-27",
-   "url": "https://www.osym.gov.tr/2026yds1-sinav-sonuclari-aciklandi",
-   "exam": "yds"
   }
  ]
 }
