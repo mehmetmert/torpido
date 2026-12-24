@@ -1,0 +1,2732 @@
+{
+ "schema": 1,
+ "asOf": "2026-12-05",
+ "data": {
+  "params.COMMERCIAL_ADVANCE_INTEREST": [
+   {
+    "from": "2025-12-20",
+    "value": 0.3975,
+    "source": "TCMB avans faizi (3095 md. 2/2) (VERIFY)"
+   }
+  ],
+  "params.DEPOSIT_WITHHOLDING": [
+   {
+    "from": "2026-01-01",
+    "value": {
+     "tlUpTo6m": 0.175,
+     "tlUpTo1y": 0.15,
+     "tlOver1y": 0.1,
+     "fx": 0.25
+    },
+    "source": "CBK 10041 (VERIFY)"
+   }
+  ],
+  "params.INCOME_TAX": [
+   {
+    "from": "2026-01-01",
+    "value": {
+     "wage": [
+      {
+       "upTo": 190000,
+       "rate": 0.15
+      },
+      {
+       "upTo": 400000,
+       "rate": 0.2
+      },
+      {
+       "upTo": 1500000,
+       "rate": 0.27
+      },
+      {
+       "upTo": 5300000,
+       "rate": 0.35
+      },
+      {
+       "upTo": "Infinity",
+       "rate": 0.4
+      }
+     ],
+     "nonWage": [
+      {
+       "upTo": 190000,
+       "rate": 0.15
+      },
+      {
+       "upTo": 400000,
+       "rate": 0.2
+      },
+      {
+       "upTo": 1000000,
+       "rate": 0.27
+      },
+      {
+       "upTo": 5300000,
+       "rate": 0.35
+      },
+      {
+       "upTo": "Infinity",
+       "rate": 0.4
+      }
+     ]
+    },
+    "source": "GİB 2026 gelir vergisi tarifesi (VUK Genel Tebliği) (VERIFY)"
+   }
+  ],
+  "params.LATE_PAYMENT_SURCHARGE": [
+   {
+    "from": "2025-11-13",
+    "value": 0.037,
+    "source": "6183 md. 51 + CBK"
+   },
+   {
+    "from": "2026-11-27",
+    "value": 0.032,
+    "source": "6183 md. 51 + CBK (VERIFY)"
+   }
+  ],
+  "params.LEGAL_INTEREST": [
+   {
+    "from": "2024-06-01",
+    "value": 0.24,
+    "source": "3095 s.K. md. 1 + CBK"
+   },
+   {
+    "from": "2026-07-31",
+    "value": 0.31,
+    "source": "3095 s.K. md. 1 + CBK (VERIFY)"
+   }
+  ],
+  "params.LOAN_TAX": {
+   "consumer": {
+    "kkdf": 0.15,
+    "bsmv": 0.15,
+    "source": "KKDF: 88/12944 BKK + CB kararları; BSMV: 6802 s. Gider Vergileri K. md. 28 (VERIFY)"
+   },
+   "vehicle": {
+    "kkdf": 0.15,
+    "bsmv": 0.15,
+    "source": "Taşıt kredisi tüketici kredisi gibi (VERIFY)"
+   },
+   "housing": {
+    "kkdf": 0,
+    "bsmv": 0,
+    "source": "Konut kredisi KKDF/BSMV istisnası (VERIFY)"
+   },
+   "commercial": {
+    "kkdf": 0,
+    "bsmv": 0.05,
+    "source": "Ticari kredi BSMV %5, TL ticari kredide KKDF yok (VERIFY)"
+   }
+  },
+  "params.MIN_WAGE": [
+   {
+    "from": "2025-01-01",
+    "value": {
+     "gross": 26005.5,
+     "net": 22104.67
+    },
+    "source": "Asgari Ücret Tespit Komisyonu 2025"
+   },
+   {
+    "from": "2026-01-01",
+    "value": {
+     "gross": 33030,
+     "net": 28075.5
+    },
+    "source": "Asgari Ücret Tespit Komisyonu kararı, RG 2026 (VERIFY)"
+   }
+  ],
+  "params.NOTICE_WEEKS": [
+   {
+    "minMonths": 0,
+    "weeks": 2
+   },
+   {
+    "minMonths": 6,
+    "weeks": 4
+   },
+   {
+    "minMonths": 18,
+    "weeks": 6
+   },
+   {
+    "minMonths": 36,
+    "weeks": 8
+   }
+  ],
+  "params.OVERTIME": {
+   "overtimeRate": 0.5,
+   "extraTimeRate": 0.25,
+   "yearlyMaxHours": 270,
+   "weeklyLimit": 45,
+   "source": "4857 s. İş K. md. 41"
+  },
+  "params.PAYROLL": [
+   {
+    "from": "2026-01-01",
+    "value": {
+     "sgkEmployee": 0.14,
+     "unempEmployee": 0.01,
+     "sgkEmployer": 0.2175,
+     "unempEmployer": 0.02,
+     "treasuryDiscount": 0.02,
+     "stampRate": 0.00759,
+     "pekMin": 33030,
+     "pekMax": 297270,
+     "minWageTaxExemption": [
+      4211.33,
+      4211.33,
+      4211.33,
+      4211.33,
+      4211.33,
+      4211.33,
+      4537.75,
+      5615.1,
+      5615.1,
+      5615.1,
+      5615.1,
+      5615.1
+     ],
+     "minWageStampExemption": 250.7
+    },
+    "source": "5510 s.K. md. 81-82; 4447 s.K.; 488 s. Damga V.K.; GVK md. 23/18 (VERIFY)"
+   }
+  ],
+  "params.RENT_INCREASE": [
+   {
+    "month": "2026-11",
+    "rate": 0.3113
+   }
+  ],
+  "params.REVALUATION_RATE": [
+   {
+    "from": "2026-12-01",
+    "value": 0.2783,
+    "source": "VUK Genel Tebliği 599 (2027 için) (VERIFY)"
+   }
+  ],
+  "params.SEVERANCE_CAP": [
+   {
+    "from": "2025-01-01",
+    "value": 46655.43,
+    "source": "Hazine ve Maliye Bak. genelgesi 2025/1"
+   },
+   {
+    "from": "2025-07-01",
+    "value": 53919.68,
+    "source": "Hazine ve Maliye Bak. genelgesi 2025/2"
+   },
+   {
+    "from": "2026-01-01",
+    "value": 64948.77,
+    "source": "Hazine ve Maliye Bak. genelgesi 2026/1 (VERIFY)"
+   },
+   {
+    "from": "2026-07-01",
+    "value": 73729.87,
+    "source": "Hazine ve Maliye Bak. genelgesi 2026/2 (VERIFY)"
+   }
+  ],
+  "params.TTK1530": [
+   {
+    "from": "2026-01-01",
+    "value": {
+     "rate": 0.43,
+     "minComp": 2020
+    },
+    "source": "TCMB TTK 1530 duyurusu (VERIFY)"
+   }
+  ],
+  "params.VAT_RATES": [
+   {
+    "from": "2023-07-10",
+    "value": [
+     1,
+     10,
+     20
+    ],
+    "source": "2023/7300 CBK"
+   }
+  ],
+  "finance.BANK_CODES": {
+   "00010": "T.C. Ziraat Bankası",
+   "00012": "Türkiye Halk Bankası",
+   "00015": "Türkiye Vakıflar Bankası",
+   "00032": "Türk Ekonomi Bankası (TEB)",
+   "00046": "Akbank",
+   "00059": "Şekerbank",
+   "00062": "Türkiye Garanti Bankası",
+   "00064": "Türkiye İş Bankası",
+   "00067": "Yapı ve Kredi Bankası",
+   "00092": "Citibank",
+   "00099": "ING Bank",
+   "00103": "Fibabanka",
+   "00109": "ICBC Turkey Bank",
+   "00111": "QNB Bank",
+   "00123": "HSBC Bank",
+   "00124": "Alternatifbank",
+   "00125": "Burgan Bank",
+   "00134": "DenizBank",
+   "00135": "Anadolubank",
+   "00143": "Aktif Yatırım Bankası",
+   "00146": "Odeabank",
+   "00203": "Albaraka Türk Katılım Bankası",
+   "00205": "Kuveyt Türk Katılım Bankası",
+   "00206": "Türkiye Finans Katılım Bankası",
+   "00209": "Ziraat Katılım Bankası",
+   "00210": "Vakıf Katılım Bankası",
+   "00211": "Türkiye Emlak Katılım Bankası"
+  },
+  "finance.CARD_MIN_PAYMENT": [
+   {
+    "from": "2025-01-01",
+    "value": [
+     {
+      "limitUpTo": 50000,
+      "ratio": 0.2
+     },
+     {
+      "limitUpTo": "Infinity",
+      "ratio": 0.4
+     }
+    ],
+    "source": "BDDK Banka Kartları ve Kredi Kartları Yönetmeliği, asgari ödeme maddesi (VERIFY)"
+   }
+  ],
+  "finance.CARD_RATES": [
+   {
+    "from": "2025-12-01",
+    "value": [
+     {
+      "upTo": 30000,
+      "contract": 3.25,
+      "late": 3.55
+     },
+     {
+      "upTo": 180000,
+      "contract": 3.75,
+      "late": 4.05
+     },
+     {
+      "upTo": "Infinity",
+      "contract": 4.25,
+      "late": 4.55
+     }
+    ],
+    "source": "TCMB kredi kartı işlemlerinde azami faiz oranları duyurusu (VERIFY — kademe sınırları ve oranlar)"
+   }
+  ],
+  "finance.DIVIDEND_WITHHOLDING": [
+   {
+    "from": "2021-12-22",
+    "value": 0.1,
+    "source": "GVK md. 94/6-b-i + CBK 4936"
+   },
+   {
+    "from": "2024-12-23",
+    "value": 0.15,
+    "source": "GVK md. 94/6-b-i + CBK 9286 (VERIFY)"
+   }
+  ],
+  "finance.EARLY_PAYOFF_FEE": {
+   "consumerOver1y": 0.01,
+   "consumerUpTo1y": 0.005,
+   "housingFixed": 0.02,
+   "source": "6502 s. TKHK md. 37 + Tüketici Kredisi Sözleşmeleri Yön.; konut: Konut Finansmanı Sözleşmeleri Yön. (VERIFY)"
+  },
+  "finance.LOAN_FILE_FEE": {
+   "maxRate": 0.005,
+   "bsmvOnFee": 0.05,
+   "source": "TCMB Finansal Hizmet Ücretlerine İlişkin Tebliğ (2020/7) ek listesi; BSMV 6802 md. 28 (VERIFY)"
+  },
+  "finance.LOAN_LATE_MARKUP": {
+   "factor": 1.3,
+   "source": "6502 s. TKHK — temerrüt faizi üst sınırı (VERIFY)"
+  },
+  "finance.REPO_WITHHOLDING": [
+   {
+    "from": "2025-01-01",
+    "value": 0.15,
+    "source": "GVK geçici md. 67 + CBK (VERIFY)"
+   }
+  ],
+  "salary.ACCOMMODATION_TAX": {
+   "rate": 0.02,
+   "accommodationVat": 0.1,
+   "source": "7194 s.K. Konaklama Vergisi; KDV %10 (VERIFY)"
+  },
+  "salary.ANNUAL_LEAVE": {
+   "tiers": [
+    {
+     "maxYear": 5,
+     "days": 14
+    },
+    {
+     "maxYear": 14,
+     "days": 20
+    },
+    {
+     "maxYear": "Infinity",
+     "days": 26
+    }
+   ],
+   "ageMinDays": 20,
+   "youngMaxAge": 18,
+   "oldMinAge": 50,
+   "undergroundExtra": 4,
+   "source": "4857 s. İş K. md. 53"
+  },
+  "salary.BORROWING": {
+   "domesticRate": 0.32,
+   "abroadRate": 0.45,
+   "source": "5510 md. 41 (%32), 3201 s.K. (%45), PEK alt-üst sınırı arasında (VERIFY)"
+  },
+  "salary.CAPITAL_GAIN_EXEMPTION": [
+   {
+    "from": "2025-01-01",
+    "value": 120000,
+    "source": "GVK mük. md. 80 (2025) (VERIFY)"
+   },
+   {
+    "from": "2026-01-01",
+    "value": 150000,
+    "source": "GVK mük. md. 80 (2026) (VERIFY)"
+   }
+  ],
+  "salary.CAR_LIMITS": [
+   {
+    "from": "2025-01-01",
+    "value": {
+     "deductible": 0.7,
+     "rentMonthly": 37000,
+     "capExclTax": 1100000,
+     "capInclTax": 2100000
+    },
+    "source": "GVK 40/5, KVK 11/1-b; 2025 tutarları (VERIFY)"
+   },
+   {
+    "from": "2026-01-01",
+    "value": {
+     "deductible": 0.7,
+     "rentMonthly": 46000,
+     "capExclTax": 1380000,
+     "capInclTax": 2630000
+    },
+    "source": "GVK 40/5, KVK 11/1-b; 2026 tutarları tahmini (VERIFY)"
+   }
+  ],
+  "salary.CORPORATE": {
+   "standard": 0.25,
+   "financial": 0.3,
+   "minimum": 0.1,
+   "dividendWithholding": 0.15,
+   "source": "5520 s. KVK md. 32, 32/C; GVK md. 94/6-b + CBK (temettü stopajı) (VERIFY)"
+  },
+  "salary.DEPRECIATION": {
+   "decliningMaxRate": 0.5,
+   "source": "VUK md. 315 (normal), md. 316 (azalan bakiyeler, en çok %50)"
+  },
+  "salary.FREELANCE_WITHHOLDING": {
+   "rate": 0.2,
+   "source": "GVK md. 94/2-b"
+  },
+  "salary.FX_PURCHASE_TAX": {
+   "rate": 0.002,
+   "source": "BSMV — döviz satışı (kambiyo), 6802 s.K. md. 33 + CBK (VERIFY)"
+  },
+  "salary.INHERITANCE": [
+   {
+    "from": "2026-01-01",
+    "value": {
+     "inheritance": [
+      {
+       "upTo": 3000000,
+       "rate": 0.01
+      },
+      {
+       "upTo": 10200000,
+       "rate": 0.03
+      },
+      {
+       "upTo": 25200000,
+       "rate": 0.05
+      },
+      {
+       "upTo": 53400000,
+       "rate": 0.07
+      },
+      {
+       "upTo": "Infinity",
+       "rate": 0.1
+      }
+     ],
+     "gift": [
+      {
+       "upTo": 3000000,
+       "rate": 0.1
+      },
+      {
+       "upTo": 10200000,
+       "rate": 0.15
+      },
+      {
+       "upTo": 25200000,
+       "rate": 0.2
+      },
+      {
+       "upTo": 53400000,
+       "rate": 0.25
+      },
+      {
+       "upTo": "Infinity",
+       "rate": 0.3
+      }
+     ],
+     "exemptChild": 3648000,
+     "exemptSpouseNoChild": 7296000,
+     "exemptGift": 84000
+    },
+    "source": "7338 s.K. md. 4 ve 16; 2026 tutarları tahmini (VERIFY)"
+   }
+  ],
+  "salary.MATERNITY": {
+   "beforeWeeks": 8,
+   "afterWeeks": 8,
+   "multipleExtraWeeks": 2,
+   "minBeforeWeeks": 3,
+   "unpaidMonths": 6,
+   "source": "4857 s. İş K. md. 74 (VERIFY: süreyi uzatan değişiklik önerileri izlenmeli)"
+  },
+  "salary.PROPERTY_TAX": {
+   "housing": 0.001,
+   "building": 0.002,
+   "land": 0.001,
+   "plot": 0.003,
+   "metroMultiplier": 2,
+   "source": "1319 s. Emlak Vergisi K. md. 8, 18 (büyükşehir %100 artırımlı) (VERIFY)"
+  },
+  "salary.RENT_EXEMPTION": [
+   {
+    "from": "2025-01-01",
+    "value": 47000,
+    "source": "GVK md. 21 (2025)"
+   },
+   {
+    "from": "2026-01-01",
+    "value": 58000,
+    "source": "GVK md. 21 (2026) (VERIFY)"
+   }
+  ],
+  "salary.RENT_LUMP_EXPENSE": {
+   "rate": 0.15,
+   "source": "GVK md. 74"
+  },
+  "salary.RENT_WITHHOLDING": {
+   "rate": 0.2,
+   "source": "GVK md. 94/5-a"
+  },
+  "salary.RETIREMENT": {
+   "eytCutoff": "1999-09-08",
+   "law5510Start": "2008-05-01",
+   "eyt": {
+    "womenYears": 20,
+    "menYears": 25,
+    "baseDays": 5000,
+    "step": 75,
+    "maxDays": 5975,
+    "womenStepStart": "1986-05-24",
+    "womenStepMonths": 12,
+    "menStepStart": "1981-05-24",
+    "menStepMonths": 18
+   },
+   "law4447": {
+    "days": 7000,
+    "altYears": 25,
+    "altDays": 4500
+   },
+   "law5510": {
+    "days": 7200
+   },
+   "source": "506 s.K. geçici 81, 4447, 5510 md. 28 ve geçici md., 7438 s.K. (EYT) — tahmini (VERIFY)"
+  },
+  "salary.RETIREMENT_AGE_STEPS": [
+   {
+    "fromYear": 0,
+    "women": 58,
+    "men": 60
+   },
+   {
+    "fromYear": 2036,
+    "women": 59,
+    "men": 61
+   },
+   {
+    "fromYear": 2038,
+    "women": 60,
+    "men": 62
+   },
+   {
+    "fromYear": 2040,
+    "women": 61,
+    "men": 63
+   },
+   {
+    "fromYear": 2042,
+    "women": 62,
+    "men": 64
+   },
+   {
+    "fromYear": 2044,
+    "women": 63,
+    "men": 65
+   },
+   {
+    "fromYear": 2046,
+    "women": 64,
+    "men": 65
+   },
+   {
+    "fromYear": 2048,
+    "women": 65,
+    "men": 65
+   }
+  ],
+  "salary.SHORT_TIME": {
+   "rate": 0.6,
+   "capOfMinWage": 1.5,
+   "maxMonths": 3,
+   "source": "4447 s.K. ek md. 2 (VERIFY)"
+  },
+  "salary.STAMP_DUTY": {
+   "contract": 0.00948,
+   "lease": 0.00189,
+   "wage": 0.00759,
+   "source": "488 s. Damga Vergisi K. 1 sayılı tablo (VERIFY)"
+  },
+  "salary.UNEMPLOYMENT": {
+   "rate": 0.4,
+   "capOfMinWage": 0.8,
+   "durations": [
+    {
+     "minDays": 600,
+     "days": 180
+    },
+    {
+     "minDays": 900,
+     "days": 240
+    },
+    {
+     "minDays": 1080,
+     "days": 300
+    }
+   ],
+   "source": "4447 s. İşsizlik Sigortası K. md. 50; yalnız damga vergisi kesilir (VERIFY)"
+  },
+  "salary.VALUABLE_HOUSING": [
+   {
+    "from": "2026-01-01",
+    "value": {
+     "threshold": 17500000,
+     "brackets": [
+      {
+       "upTo": 26250000,
+       "rate": 0.003
+      },
+      {
+       "upTo": 35000000,
+       "rate": 0.006
+      },
+      {
+       "upTo": "Infinity",
+       "rate": 0.01
+      }
+     ]
+    },
+    "source": "1319 s.K. mük. md. 42-46; 2026 tutarları tahmini (VERIFY)"
+   }
+  ],
+  "commerce.DESI_DIVISORS": [
+   3000,
+   5000
+  ],
+  "commerce.EMSAL_EXEMPT_MAX": {
+   "share": 0.3,
+   "source": "Planlı Alanlar İmar Yönetmeliği md. 5 (VERIFY)"
+  },
+  "commerce.TITLE_DEED_FEE": {
+   "ratePerSide": 0.02,
+   "source": "492 s. Harçlar K. (4) s. tarife md. 20/a (VERIFY)"
+  },
+  "commerce.TITLE_DEED_REVOLVING_FUND_DEFAULT": {
+   "amount": 3000,
+   "year": 2026,
+   "source": "TKGM döner sermaye ücret tarifesi 2026 (VERIFY)"
+  },
+  "education.HIGH_SCHOOL": {
+   "passScore": 50,
+   "tesekkur": 70,
+   "takdir": 85,
+   "maxConditionalFails": 3,
+   "maxUnexcused": 10,
+   "maxTotalAbsence": 30,
+   "source": "MEB Ortaöğretim Kurumları Yönetmeliği (VERIFY)"
+  },
+  "education.HONORS": {
+   "honor": 3,
+   "highHonor": 3.5
+  },
+  "education.LETTER_GRADES": {
+   "AA": 4,
+   "BA": 3.5,
+   "BB": 3,
+   "CB": 2.5,
+   "CC": 2,
+   "DC": 1.5,
+   "DD": 1,
+   "FD": 0.5,
+   "FF": 0,
+   "DZ": 0
+  },
+  "education.OBP": {
+   "multiplier": 5,
+   "minDiploma": 50,
+   "coef": 0.12,
+   "placedCoef": 0.06,
+   "source": "ÖSYM YKS Kılavuzu (VERIFY)"
+  },
+  "education.SCHOOL_START": {
+   "earliest": 66,
+   "standard": 69,
+   "compulsory": 72,
+   "cutoffMonth": 9,
+   "cutoffDay": 30,
+   "source": "MEB Okul Öncesi ve İlköğretim Kurumları Yönetmeliği (VERIFY)"
+  },
+  "education.UNI_ATTENDANCE": {
+   "theory": 70,
+   "practice": 80,
+   "weeks": 14
+  },
+  "education.YOK_4_TO_100": {
+   "step": 23.333333333333332,
+   "source": "YÖK 4'lük sistem not dönüşüm tablosu (VERIFY)"
+  },
+  "exam.AGS": [
+   {
+    "year": 2026,
+    "stats": {
+     "sozel": {
+      "mean": 8,
+      "sd": 3.5
+     },
+     "sayisal": {
+      "mean": 3.4,
+      "sd": 3.9
+     },
+     "tarih": {
+      "mean": 2.5,
+      "sd": 1.6
+     },
+     "cografya": {
+      "mean": 2.2,
+      "sd": 1.7
+     },
+     "egitim": {
+      "mean": 11.2,
+      "sd": 6.3
+     },
+     "mevzuat": {
+      "mean": 3,
+      "sd": 2
+     },
+     "oabt": {
+      "mean": 15,
+      "sd": 8
+     }
+    },
+    "rho": 0.6,
+    "source": "Sayısal, coğrafya, eğitim ort./ss 2026 AGS basın haberlerinden; diğerleri varsayım (VERIFY)"
+   }
+  ],
+  "exam.AGS_WEIGHTS": {
+   "p1": {
+    "sozel": 0.2,
+    "sayisal": 0.2,
+    "tarih": 0.15,
+    "cografya": 0.1,
+    "egitim": 0.25,
+    "mevzuat": 0.1
+   },
+   "p2": {
+    "sozel": 0.1,
+    "sayisal": 0.1,
+    "tarih": 0.075,
+    "cografya": 0.05,
+    "egitim": 0.125,
+    "mevzuat": 0.05,
+    "oabt": 0.5
+   }
+  },
+  "exam.ALES": [
+   {
+    "year": 2026,
+    "stats": {
+     "say": {
+      "mean": 17,
+      "sd": 11
+     },
+     "soz": {
+      "mean": 25,
+      "sd": 9
+     }
+    },
+    "rho": 0.6,
+    "source": "Resmî tablo bulunamadı; varsayılan ortalamalar (VERIFY)"
+   }
+  ],
+  "exam.ALES_WEIGHTS": {
+   "say": {
+    "say": 0.75,
+    "soz": 0.25
+   },
+   "soz": {
+    "say": 0.25,
+    "soz": 0.75
+   },
+   "ea": {
+    "say": 0.5,
+    "soz": 0.5
+   }
+  },
+  "exam.DGS": {
+   "say": [
+    {
+     "year": 2025,
+     "base": 100,
+     "coeffs": {
+      "say": 3,
+      "soz": 0.6
+     },
+     "source": "Hazırlık sitesi tahmini katsayıları (VERIFY)"
+    }
+   ],
+   "soz": [
+    {
+     "year": 2025,
+     "base": 100,
+     "coeffs": {
+      "say": 0.6,
+      "soz": 3
+     },
+     "source": "Hazırlık sitesi tahmini katsayıları (VERIFY)"
+    }
+   ],
+   "ea": [
+    {
+     "year": 2025,
+     "base": 100,
+     "coeffs": {
+      "say": 1.8,
+      "soz": 1.8
+     },
+     "source": "Hazırlık sitesi tahmini katsayıları (VERIFY)"
+    }
+   ]
+  },
+  "exam.DGS_OBP": {
+   "mult": 0.8,
+   "min": 40,
+   "max": 80,
+   "weight": 0.6,
+   "weightPlaced": 0.45
+  },
+  "exam.DUS": [
+   {
+    "year": 2025,
+    "stats": {
+     "temel": {
+      "mean": 15,
+      "sd": 7
+     },
+     "klinik": {
+      "mean": 30,
+      "sd": 12
+     }
+    },
+    "rho": 0.7,
+    "source": "Resmî ort./ss ve ağırlık bulunamadı; varsayım (VERIFY)"
+   }
+  ],
+  "exam.DUS_WEIGHTS": {
+   "temel": 0.3333333333333333,
+   "klinik": 0.6666666666666666
+  },
+  "exam.EKPSS": [
+   {
+    "year": 2026,
+    "stats": {
+     "gy": {
+      "mean": 12,
+      "sd": 6
+     },
+     "gk": {
+      "mean": 11,
+      "sd": 6
+     }
+    },
+    "rho": 0.7,
+    "source": "Resmî tablo bulunamadı; varsayılan ortalamalar (VERIFY)"
+   }
+  ],
+  "exam.HMGS": {
+   "questions": 120,
+   "pass": 70,
+   "source": "ÖSYM HMGS kuralı (VERIFY)"
+  },
+  "exam.ISG": {
+   "questions": 50,
+   "pass": 70,
+   "source": "ÖSYM İSG sınav açıklaması (VERIFY)"
+  },
+  "exam.KPSS_LISANS": [
+   {
+    "year": 2026,
+    "stats": {
+     "gy": {
+      "mean": 19.43895,
+      "sd": 8.86348
+     },
+     "gk": {
+      "mean": 20.07724,
+      "sd": 12.15079
+     }
+    },
+    "rho": 0.7,
+    "source": "ÖSYM 2026-KPSS Lisans sayısal bilgiler (ham puan ort./ss); korelasyon ρ varsayım (VERIFY)"
+   },
+   {
+    "year": 2025,
+    "stats": {
+     "gy": {
+      "mean": 17.42994,
+      "sd": 9.10836
+     },
+     "gk": {
+      "mean": 14.30211,
+      "sd": 9.25736
+     }
+    },
+    "rho": 0.7,
+    "source": "ÖSYM 2025-KPSS A Grubu sayısal bilgiler (net ort./ss); korelasyon ρ varsayım (VERIFY)"
+   }
+  ],
+  "exam.KPSS_ONLISANS": [
+   {
+    "year": 2026,
+    "stats": {
+     "gy": {
+      "mean": 15,
+      "sd": 8.5
+     },
+     "gk": {
+      "mean": 16,
+      "sd": 11
+     }
+    },
+    "rho": 0.7,
+    "source": "Resmî tablo bulunamadı; lisans verisinden düşük varsayılan ortalamalar (VERIFY)"
+   }
+  ],
+  "exam.KPSS_ORTAOGRETIM": [
+   {
+    "year": 2026,
+    "stats": {
+     "gy": {
+      "mean": 13,
+      "sd": 8
+     },
+     "gk": {
+      "mean": 14,
+      "sd": 10
+     }
+    },
+    "rho": 0.7,
+    "source": "Resmî tablo bulunamadı; varsayılan ortalamalar (VERIFY)"
+   }
+  ],
+  "exam.KPSS_WEIGHTS": {
+   "p1": {
+    "gy": 0.7,
+    "gk": 0.3
+   },
+   "p2": {
+    "gy": 0.6,
+    "gk": 0.4
+   },
+   "p3": {
+    "gy": 0.5,
+    "gk": 0.5
+   },
+   "p93": {
+    "gy": 0.5,
+    "gk": 0.5
+   },
+   "p94": {
+    "gy": 0.5,
+    "gk": 0.5
+   }
+  },
+  "exam.MSU": [
+   {
+    "year": 2026,
+    "weights": {
+     "sa": {
+      "tr": 0.25,
+      "sos": 0.1,
+      "mat": 0.35,
+      "fen": 0.3
+     },
+     "ea": {
+      "tr": 0.35,
+      "sos": 0.2,
+      "mat": 0.35,
+      "fen": 0.1
+     },
+     "so": {
+      "tr": 0.35,
+      "sos": 0.35,
+      "mat": 0.2,
+      "fen": 0.1
+     },
+     "gn": {
+      "tr": 0.33,
+      "sos": 0.17,
+      "mat": 0.33,
+      "fen": 0.17
+     }
+    },
+    "source": "Hazırlık sitesi ağırlıkları; kaynaklar arasında fark var (VERIFY)"
+   }
+  ],
+  "exam.OBP": {
+   "diplomaMult": 5,
+   "weight": 0.12,
+   "weightPlaced": 0.06,
+   "minDiploma": 50,
+   "maxDiploma": 100
+  },
+  "exam.OZEL_GUVENLIK": {
+   "questions": 100,
+   "pass": 60,
+   "source": "Spec varsayımı (VERIFY)"
+  },
+  "exam.TUS": [
+   {
+    "year": 2025,
+    "stats": {
+     "ttbt": {
+      "mean": 45,
+      "sd": 15
+     },
+     "ktbt": {
+      "mean": 45,
+      "sd": 15
+     }
+    },
+    "rho": 0.8,
+    "source": "Resmî ort./ss bulunamadı; varsayım (VERIFY)"
+   }
+  ],
+  "exam.TUS_WEIGHTS": {
+   "k": {
+    "ttbt": 0.3,
+    "ktbt": 0.7
+   },
+   "t": {
+    "ttbt": 0.7,
+    "ktbt": 0.3
+   }
+  },
+  "exam.TYT": [
+   {
+    "year": 2025,
+    "base": 100,
+    "coeffs": {
+     "tr": 3.3,
+     "sos": 3.4,
+     "mat": 3.3,
+     "fen": 3.4
+    },
+    "source": "Hazırlık sitelerinde yaygın normalize katsayılar (TYT %40 payının ×2,5 karşılığı) (VERIFY)"
+   }
+  ],
+  "exam.YDS": {
+   "questions": 80,
+   "perCorrect": 1.25,
+   "levels": [
+    90,
+    80,
+    70,
+    60,
+    50
+   ]
+  },
+  "exam.YDUS": [
+   {
+    "year": 2025,
+    "stats": {
+     "bilim": {
+      "mean": 50,
+      "sd": 15
+     }
+    },
+    "rho": 1,
+    "source": "Resmî ort./ss bulunamadı; varsayım (VERIFY)"
+   }
+  ],
+  "exam.YKS_AYT": {
+   "say": [
+    {
+     "year": 2025,
+     "base": 0,
+     "coeffs": {
+      "mat": 3,
+      "fiz": 2.85,
+      "kim": 3.07,
+      "biy": 3.07
+     },
+     "source": "Hazırlık sitesi tahmini katsayıları (VERIFY)"
+    }
+   ],
+   "ea": [
+    {
+     "year": 2025,
+     "base": 0,
+     "coeffs": {
+      "mat": 3,
+      "edb": 3,
+      "tar1": 2.8,
+      "cog1": 3.33
+     },
+     "source": "Hazırlık sitesi tahmini katsayıları (VERIFY)"
+    }
+   ],
+   "soz": [
+    {
+     "year": 2025,
+     "base": 0,
+     "coeffs": {
+      "edb": 3,
+      "tar1": 2.8,
+      "cog1": 3.33,
+      "tar2": 2.91,
+      "cog2": 2.91,
+      "fel": 3,
+      "din": 3.33
+     },
+     "source": "Hazırlık sitesi tahmini katsayıları (VERIFY)"
+    }
+   ],
+   "dil": [
+    {
+     "year": 2025,
+     "base": 0,
+     "coeffs": {
+      "ydt": 3
+     },
+     "source": "YDT 80 soru × 3 = 240 (AYT payıyla aynı ölçek) (VERIFY)"
+    }
+   ]
+  },
+  "exam.YKS_TYT_PART": [
+   {
+    "year": 2025,
+    "base": 100,
+    "coeffs": {
+     "tr": 1.32,
+     "sos": 1.36,
+     "mat": 1.32,
+     "fen": 1.36
+    },
+    "source": "Hazırlık sitesi tahmini katsayıları (VERIFY)"
+   }
+  ],
+  "legal.AAUT": [
+   {
+    "from": "2026-11-04",
+    "value": {
+     "scale": [
+      {
+       "size": 800000,
+       "rate": 0.16
+      },
+      {
+       "size": 800000,
+       "rate": 0.15
+      },
+      {
+       "size": 1600000,
+       "rate": 0.14
+      },
+      {
+       "size": 1600000,
+       "rate": 0.13
+      },
+      {
+       "size": 2400000,
+       "rate": 0.11
+      },
+      {
+       "size": 3200000,
+       "rate": 0.08
+      },
+      {
+       "size": 4000000,
+       "rate": 0.05
+      },
+      {
+       "size": 4800000,
+       "rate": 0.03
+      },
+      {
+       "size": 5600000,
+       "rate": 0.02
+      },
+      {
+       "size": "Infinity",
+       "rate": 0.01
+      }
+     ],
+     "maktu": {
+      "sulh": 40000,
+      "asliye": 62000,
+      "tuketici": 30000,
+      "icraDairesi": 12500,
+      "icraMahkemesi": 15000
+     },
+     "icraMaktuThreshold": 78125,
+     "other": {
+      "agirCeza": 86000,
+      "idareDurusmasiz": 40000,
+      "idareDurusmali": 52000,
+      "oralAdviceFirstHour": 5500
+     }
+    },
+    "source": "AAÜT 2026-2027, RG 03.11.2026 sayı 33419 (Üçüncü Kısım; md. 11, 13) — ikincil kaynaklardan derlendi (VERIFY)"
+   }
+  ],
+  "legal.APARTMENT_LATE_RATE": {
+   "monthly": 0.05,
+   "source": "634 s. Kat Mülkiyeti K. md. 20/2"
+  },
+  "legal.CONCILIATOR": [
+   {
+    "from": "2026-01-01",
+    "value": {
+     "offerNegative": [
+      1158,
+      1738
+     ],
+     "positive": {
+      "2-3": [
+       3486,
+       4664
+      ],
+      "4-6": [
+       4664,
+       5822
+      ],
+      "7-9": [
+       5822,
+       6991
+      ],
+      "10+": [
+       6991,
+       8159
+      ]
+     },
+     "negative": {
+      "2-3": [
+       1738,
+       2317
+      ],
+      "4-6": [
+       2317,
+       2906
+      ],
+      "7-9": [
+       2906,
+       3486
+      ],
+      "10+": [
+       3486,
+       4065
+      ]
+     }
+    },
+    "source": "2026 Yılı Uzlaştırmacı Asgari Ücret Tarifesi, RG 31.12.2025 sayı 33124, md. 8 (VERIFY)"
+   }
+  ],
+  "legal.ENFORCEMENT": [
+   {
+    "from": "2026-01-01",
+    "value": {
+     "applicationFee": 732,
+     "advanceRate": 0.005,
+     "collection": {
+      "beforeSeizure": 0.0455,
+      "beforeSale": 0.091,
+      "afterSale": 0.1138
+     },
+     "prisonRate": 0.02,
+     "powerOfAttorneyCopy": 104,
+     "noticePerDebtor": 350
+    },
+    "source": "492 s. Harçlar K. md. 29 ve (1) sayılı tarife B; 98 Seri No.lu HK Genel Tebliği (2026 maktu); 5275 s.K. cezaevi harcı; tebligat gideri tahminî (VERIFY)"
+   }
+  ],
+  "legal.FIXED_HOLIDAYS": [
+   "01-01",
+   "04-23",
+   "05-01",
+   "05-19",
+   "07-15",
+   "08-30",
+   "10-29"
+  ],
+  "legal.JUDICIAL_RECESS": {
+   "start": "07-20",
+   "end": "08-31",
+   "extendDays": 7,
+   "source": "6100 s. HMK md. 102-104"
+  },
+  "legal.LIMITATIONS": [
+   {
+    "id": "genel",
+    "label": {
+     "en": "General contractual claim",
+     "tr": "Genel (sözleşmeden doğan) alacak"
+    },
+    "years": 10,
+    "detail": {
+     "en": "Default period unless the law sets another one.",
+     "tr": "Kanunda başka süre yoksa uygulanan genel süre."
+    },
+    "basis": "TBK md. 146"
+   },
+   {
+    "id": "periyodik",
+    "label": {
+     "en": "Rent, interest, fees and periodic payments",
+     "tr": "Kira, faiz, ücret ve dönemsel edimler"
+    },
+    "years": 5,
+    "detail": {
+     "en": "Also covers agency, commission, works and accommodation claims.",
+     "tr": "Vekalet, komisyon, eser ve konaklama alacaklarını da kapsar."
+    },
+    "basis": "TBK md. 147"
+   },
+   {
+    "id": "haksiz-fiil",
+    "label": {
+     "en": "Tort (compensation)",
+     "tr": "Haksız fiil (tazminat)"
+    },
+    "years": 2,
+    "detail": {
+     "en": "2 years from learning of the damage and the liable person; 10 years from the act at most. A longer criminal limitation may apply.",
+     "tr": "Zararı ve faili öğrenmeden itibaren 2 yıl, her hâlde fiilden itibaren 10 yıl. Ceza zamanaşımı daha uzunsa o uygulanır."
+    },
+    "basis": "TBK md. 72"
+   },
+   {
+    "id": "sebepsiz",
+    "label": {
+     "en": "Unjust enrichment",
+     "tr": "Sebepsiz zenginleşme"
+    },
+    "years": 2,
+    "detail": {
+     "en": "2 years from learning of the right to claim; 10 years from enrichment at most.",
+     "tr": "Geri isteme hakkının öğrenilmesinden itibaren 2 yıl, her hâlde 10 yıl."
+    },
+    "basis": "TBK md. 82"
+   },
+   {
+    "id": "isci",
+    "label": {
+     "en": "Employee claims (wages, severance, leave)",
+     "tr": "İşçilik alacakları (ücret, kıdem, ihbar, izin)"
+    },
+    "years": 5,
+    "detail": {
+     "en": "Severance, notice pay, annual leave and wage claims.",
+     "tr": "Kıdem ve ihbar tazminatı, yıllık izin ve ücret alacakları."
+    },
+    "basis": "4857 s. İş K. md. 32 ve ek md. 3"
+   },
+   {
+    "id": "ayipli-mal",
+    "label": {
+     "en": "Defective goods (consumer)",
+     "tr": "Ayıplı mal (tüketici)"
+    },
+    "years": 2,
+    "detail": {
+     "en": "2 years from delivery; 5 years for housing. No limit if the defect was concealed by gross fault or fraud.",
+     "tr": "Teslimden itibaren 2 yıl; konutta 5 yıl. Ağır kusur veya hile ile gizlenmişse süre uygulanmaz."
+    },
+    "basis": "6502 s. TKHK md. 12"
+   },
+   {
+    "id": "cek",
+    "label": {
+     "en": "Cheque (recourse against endorsers/drawer)",
+     "tr": "Çek (ciranta ve keşideciye başvuru)"
+    },
+    "years": 0,
+    "months": 6,
+    "detail": {
+     "en": "6 months from the end of the presentment period.",
+     "tr": "İbraz süresinin bitiminden itibaren 6 ay."
+    },
+    "basis": "TTK md. 814"
+   },
+   {
+    "id": "bono",
+    "label": {
+     "en": "Promissory note / bill against maker or acceptor",
+     "tr": "Bono / poliçe (düzenleyen, kabul eden)"
+    },
+    "years": 3,
+    "detail": {
+     "en": "3 years from maturity; claims against endorsers are shorter (1 year).",
+     "tr": "Vadeden itibaren 3 yıl; cirantalara karşı süre daha kısadır (1 yıl)."
+    },
+    "basis": "TTK md. 749 (778 ile bono)"
+   },
+   {
+    "id": "ilam",
+    "label": {
+     "en": "Court judgment (enforcement)",
+     "tr": "İlamlı alacak (icra)"
+    },
+    "years": 10,
+    "detail": {
+     "en": "Enforcement of judgments lapses 10 years after the last action.",
+     "tr": "İlamın icrası son işlemden itibaren 10 yılda zamanaşımına uğrar."
+    },
+    "basis": "İİK md. 39"
+   },
+   {
+    "id": "sigorta",
+    "label": {
+     "en": "Insurance contract claims",
+     "tr": "Sigorta sözleşmesinden doğan alacak"
+    },
+    "years": 2,
+    "detail": {
+     "en": "2 years from the claim becoming due; 6 years from the event at most.",
+     "tr": "Muacceliyetten itibaren 2 yıl, her hâlde rizikodan itibaren 6 yıl."
+    },
+    "basis": "TTK md. 1420"
+   },
+   {
+    "id": "vergi",
+    "label": {
+     "en": "Tax assessment",
+     "tr": "Vergi tarh zamanaşımı"
+    },
+    "years": 5,
+    "detail": {
+     "en": "5 years from the start of the year after the tax became due.",
+     "tr": "Verginin doğduğu yılı izleyen yılbaşından itibaren 5 yıl."
+    },
+    "basis": "VUK md. 114"
+   },
+   {
+    "id": "kamu-tahsil",
+    "label": {
+     "en": "Collection of public receivables",
+     "tr": "Kamu alacağının tahsili"
+    },
+    "years": 5,
+    "detail": {
+     "en": "5 years from the start of the year after the due date.",
+     "tr": "Vadenin rastladığı yılı izleyen yılbaşından itibaren 5 yıl."
+    },
+    "basis": "6183 s.K. md. 102"
+   }
+  ],
+  "legal.MEDIATION": [
+   {
+    "from": "2026-01-01",
+    "value": {
+     "hourly": {
+      "ticari": [
+       1500,
+       3200,
+       3300,
+       3400
+      ],
+      "kira": [
+       1170,
+       2540,
+       2640,
+       2740
+      ],
+      "ortaklik": [
+       1170,
+       2540,
+       2640,
+       2740
+      ],
+      "isci": [
+       1130,
+       2460,
+       2560,
+       2660
+      ],
+      "aile": [
+       1000,
+       2200,
+       2300,
+       2400
+      ],
+      "tuketici": [
+       1000,
+       2200,
+       2300,
+       2400
+      ],
+      "diger": [
+       1000,
+       2200,
+       2300,
+       2400
+      ]
+     },
+     "scaleSingle": [
+      {
+       "size": 600000,
+       "rate": 0.06
+      },
+      {
+       "size": 960000,
+       "rate": 0.05
+      },
+      {
+       "size": 1560000,
+       "rate": 0.04
+      },
+      {
+       "size": 3120000,
+       "rate": 0.03
+      },
+      {
+       "size": 9360000,
+       "rate": 0.02
+      },
+      {
+       "size": 12480000,
+       "rate": 0.015
+      },
+      {
+       "size": 24960000,
+       "rate": 0.01
+      },
+      {
+       "size": "Infinity",
+       "rate": 0.005
+      }
+     ],
+     "scaleMulti": [
+      {
+       "size": 600000,
+       "rate": 0.09
+      },
+      {
+       "size": 960000,
+       "rate": 0.075
+      },
+      {
+       "size": 1560000,
+       "rate": 0.06
+      },
+      {
+       "size": 3120000,
+       "rate": 0.045
+      },
+      {
+       "size": 9360000,
+       "rate": 0.03
+      },
+      {
+       "size": 12480000,
+       "rate": 0.025
+      },
+      {
+       "size": 24960000,
+       "rate": 0.015
+      },
+      {
+       "size": "Infinity",
+       "rate": 0.01
+      }
+     ],
+     "minAgreement": 9000,
+     "minAgreementCommercial": 13000
+    },
+    "source": "2026 Yılı Arabuluculuk Asgari Ücret Tarifesi, RG 26.12.2025 sayı 33119 (md. 7; ek tablo ikincil kaynaktan) (VERIFY)"
+   }
+  ],
+  "other.ABJAD": {
+   "ا": 1,
+   "أ": 1,
+   "إ": 1,
+   "آ": 1,
+   "ء": 1,
+   "ٱ": 1,
+   "ب": 2,
+   "ج": 3,
+   "د": 4,
+   "ه": 5,
+   "ة": 5,
+   "و": 6,
+   "ؤ": 6,
+   "ز": 7,
+   "ح": 8,
+   "ط": 9,
+   "ي": 10,
+   "ى": 10,
+   "ئ": 10,
+   "ك": 20,
+   "ل": 30,
+   "م": 40,
+   "ن": 50,
+   "س": 60,
+   "ع": 70,
+   "ف": 80,
+   "ص": 90,
+   "ق": 100,
+   "ر": 200,
+   "ش": 300,
+   "ت": 400,
+   "ث": 500,
+   "خ": 600,
+   "ذ": 700,
+   "ض": 800,
+   "ظ": 900,
+   "غ": 1000,
+   "پ": 2,
+   "چ": 3,
+   "ژ": 7,
+   "گ": 20,
+   "ک": 20,
+   "ی": 10,
+   "ۀ": 5
+  },
+  "other.EXTRA_LESSON": [
+   {
+    "from": "2026-07-01",
+    "value": {
+     "coefficient": 1.575512,
+     "dayIndicator": 140,
+     "nightIndicator": 150,
+     "masters": 0.07,
+     "doctorate": 0.2,
+     "stamp": 0.00759
+    },
+    "source": "Memur aylık katsayısı Tem-Ara 2026 = 1,575512; gösterge 140/150 (Ek Ders Kararı); lisansüstü artışları ikincil kaynaktan (VERIFY)"
+   }
+  ],
+  "other.FITRE": [
+   {
+    "from": "2026-02-01",
+    "value": 240,
+    "source": "Diyanet DİYK kararı: 2026 Ramazan – 2027 Ramazan fitre 240 TL (VERIFY)"
+   }
+  ],
+  "other.INSPECTION": [
+   {
+    "from": "2026-01-01",
+    "value": {
+     "fee": {
+      "car": 3288,
+      "heavy": 4446,
+      "moto": 1674
+     },
+     "emission": 460,
+     "lateMonthlyRate": 0.05
+    },
+    "source": "TÜVTÜRK 2026 ücret tarifesi (KDV dahil; ikincil kaynaklardan); gecikme her ay için %5 — Araç Muayene Yönetmeliği (VERIFY)"
+   }
+  ],
+  "other.KAABA": {
+   "lat": 21.4225,
+   "lon": 39.8262
+  },
+  "other.PROVINCES": [
+   {
+    "plate": 1,
+    "name": "Adana",
+    "lat": 37,
+    "lon": 35.3213
+   },
+   {
+    "plate": 2,
+    "name": "Adıyaman",
+    "lat": 37.7648,
+    "lon": 38.2786
+   },
+   {
+    "plate": 3,
+    "name": "Afyonkarahisar",
+    "lat": 38.7507,
+    "lon": 30.5567
+   },
+   {
+    "plate": 4,
+    "name": "Ağrı",
+    "lat": 39.7191,
+    "lon": 43.0503
+   },
+   {
+    "plate": 5,
+    "name": "Amasya",
+    "lat": 40.6499,
+    "lon": 35.8353
+   },
+   {
+    "plate": 6,
+    "name": "Ankara",
+    "lat": 39.9334,
+    "lon": 32.8597
+   },
+   {
+    "plate": 7,
+    "name": "Antalya",
+    "lat": 36.8969,
+    "lon": 30.7133
+   },
+   {
+    "plate": 8,
+    "name": "Artvin",
+    "lat": 41.1828,
+    "lon": 41.8183
+   },
+   {
+    "plate": 9,
+    "name": "Aydın",
+    "lat": 37.856,
+    "lon": 27.8416
+   },
+   {
+    "plate": 10,
+    "name": "Balıkesir",
+    "lat": 39.6484,
+    "lon": 27.8826
+   },
+   {
+    "plate": 11,
+    "name": "Bilecik",
+    "lat": 40.1451,
+    "lon": 29.9799
+   },
+   {
+    "plate": 12,
+    "name": "Bingöl",
+    "lat": 38.8847,
+    "lon": 40.4939
+   },
+   {
+    "plate": 13,
+    "name": "Bitlis",
+    "lat": 38.4006,
+    "lon": 42.1095
+   },
+   {
+    "plate": 14,
+    "name": "Bolu",
+    "lat": 40.735,
+    "lon": 31.6061
+   },
+   {
+    "plate": 15,
+    "name": "Burdur",
+    "lat": 37.7203,
+    "lon": 30.2908
+   },
+   {
+    "plate": 16,
+    "name": "Bursa",
+    "lat": 40.1826,
+    "lon": 29.0665
+   },
+   {
+    "plate": 17,
+    "name": "Çanakkale",
+    "lat": 40.1553,
+    "lon": 26.4142
+   },
+   {
+    "plate": 18,
+    "name": "Çankırı",
+    "lat": 40.6013,
+    "lon": 33.6134
+   },
+   {
+    "plate": 19,
+    "name": "Çorum",
+    "lat": 40.5506,
+    "lon": 34.9556
+   },
+   {
+    "plate": 20,
+    "name": "Denizli",
+    "lat": 37.7765,
+    "lon": 29.0864
+   },
+   {
+    "plate": 21,
+    "name": "Diyarbakır",
+    "lat": 37.9144,
+    "lon": 40.2306
+   },
+   {
+    "plate": 22,
+    "name": "Edirne",
+    "lat": 41.6771,
+    "lon": 26.5557
+   },
+   {
+    "plate": 23,
+    "name": "Elazığ",
+    "lat": 38.681,
+    "lon": 39.2264
+   },
+   {
+    "plate": 24,
+    "name": "Erzincan",
+    "lat": 39.75,
+    "lon": 39.5
+   },
+   {
+    "plate": 25,
+    "name": "Erzurum",
+    "lat": 39.9043,
+    "lon": 41.2679
+   },
+   {
+    "plate": 26,
+    "name": "Eskişehir",
+    "lat": 39.7767,
+    "lon": 30.5206
+   },
+   {
+    "plate": 27,
+    "name": "Gaziantep",
+    "lat": 37.0662,
+    "lon": 37.3833
+   },
+   {
+    "plate": 28,
+    "name": "Giresun",
+    "lat": 40.9128,
+    "lon": 38.3895
+   },
+   {
+    "plate": 29,
+    "name": "Gümüşhane",
+    "lat": 40.4603,
+    "lon": 39.4814
+   },
+   {
+    "plate": 30,
+    "name": "Hakkari",
+    "lat": 37.5744,
+    "lon": 43.7408
+   },
+   {
+    "plate": 31,
+    "name": "Hatay",
+    "lat": 36.2021,
+    "lon": 36.16
+   },
+   {
+    "plate": 32,
+    "name": "Isparta",
+    "lat": 37.7648,
+    "lon": 30.5566
+   },
+   {
+    "plate": 33,
+    "name": "Mersin",
+    "lat": 36.8121,
+    "lon": 34.6415
+   },
+   {
+    "plate": 34,
+    "name": "İstanbul",
+    "lat": 41.0082,
+    "lon": 28.9784
+   },
+   {
+    "plate": 35,
+    "name": "İzmir",
+    "lat": 38.4237,
+    "lon": 27.1428
+   },
+   {
+    "plate": 36,
+    "name": "Kars",
+    "lat": 40.6013,
+    "lon": 43.0975
+   },
+   {
+    "plate": 37,
+    "name": "Kastamonu",
+    "lat": 41.3887,
+    "lon": 33.7827
+   },
+   {
+    "plate": 38,
+    "name": "Kayseri",
+    "lat": 38.7312,
+    "lon": 35.4787
+   },
+   {
+    "plate": 39,
+    "name": "Kırklareli",
+    "lat": 41.7351,
+    "lon": 27.2252
+   },
+   {
+    "plate": 40,
+    "name": "Kırşehir",
+    "lat": 39.1425,
+    "lon": 34.1709
+   },
+   {
+    "plate": 41,
+    "name": "Kocaeli",
+    "lat": 40.7654,
+    "lon": 29.9408
+   },
+   {
+    "plate": 42,
+    "name": "Konya",
+    "lat": 37.8746,
+    "lon": 32.4932
+   },
+   {
+    "plate": 43,
+    "name": "Kütahya",
+    "lat": 39.4242,
+    "lon": 29.9833
+   },
+   {
+    "plate": 44,
+    "name": "Malatya",
+    "lat": 38.3552,
+    "lon": 38.3095
+   },
+   {
+    "plate": 45,
+    "name": "Manisa",
+    "lat": 38.6191,
+    "lon": 27.4289
+   },
+   {
+    "plate": 46,
+    "name": "Kahramanmaraş",
+    "lat": 37.5858,
+    "lon": 36.9371
+   },
+   {
+    "plate": 47,
+    "name": "Mardin",
+    "lat": 37.3212,
+    "lon": 40.7245
+   },
+   {
+    "plate": 48,
+    "name": "Muğla",
+    "lat": 37.2153,
+    "lon": 28.3636
+   },
+   {
+    "plate": 49,
+    "name": "Muş",
+    "lat": 38.7432,
+    "lon": 41.5065
+   },
+   {
+    "plate": 50,
+    "name": "Nevşehir",
+    "lat": 38.6939,
+    "lon": 34.6857
+   },
+   {
+    "plate": 51,
+    "name": "Niğde",
+    "lat": 37.9667,
+    "lon": 34.6833
+   },
+   {
+    "plate": 52,
+    "name": "Ordu",
+    "lat": 40.9839,
+    "lon": 37.8764
+   },
+   {
+    "plate": 53,
+    "name": "Rize",
+    "lat": 41.0201,
+    "lon": 40.5234
+   },
+   {
+    "plate": 54,
+    "name": "Sakarya",
+    "lat": 40.7569,
+    "lon": 30.3781
+   },
+   {
+    "plate": 55,
+    "name": "Samsun",
+    "lat": 41.2867,
+    "lon": 36.33
+   },
+   {
+    "plate": 56,
+    "name": "Siirt",
+    "lat": 37.9333,
+    "lon": 41.95
+   },
+   {
+    "plate": 57,
+    "name": "Sinop",
+    "lat": 42.0231,
+    "lon": 35.1531
+   },
+   {
+    "plate": 58,
+    "name": "Sivas",
+    "lat": 39.7477,
+    "lon": 37.0179
+   },
+   {
+    "plate": 59,
+    "name": "Tekirdağ",
+    "lat": 40.9781,
+    "lon": 27.5117
+   },
+   {
+    "plate": 60,
+    "name": "Tokat",
+    "lat": 40.3167,
+    "lon": 36.55
+   },
+   {
+    "plate": 61,
+    "name": "Trabzon",
+    "lat": 41.0015,
+    "lon": 39.7178
+   },
+   {
+    "plate": 62,
+    "name": "Tunceli",
+    "lat": 39.1079,
+    "lon": 39.5401
+   },
+   {
+    "plate": 63,
+    "name": "Şanlıurfa",
+    "lat": 37.1591,
+    "lon": 38.7969
+   },
+   {
+    "plate": 64,
+    "name": "Uşak",
+    "lat": 38.6823,
+    "lon": 29.4082
+   },
+   {
+    "plate": 65,
+    "name": "Van",
+    "lat": 38.4891,
+    "lon": 43.4089
+   },
+   {
+    "plate": 66,
+    "name": "Yozgat",
+    "lat": 39.8181,
+    "lon": 34.8147
+   },
+   {
+    "plate": 67,
+    "name": "Zonguldak",
+    "lat": 41.4564,
+    "lon": 31.7987
+   },
+   {
+    "plate": 68,
+    "name": "Aksaray",
+    "lat": 38.3687,
+    "lon": 34.037
+   },
+   {
+    "plate": 69,
+    "name": "Bayburt",
+    "lat": 40.2552,
+    "lon": 40.2249
+   },
+   {
+    "plate": 70,
+    "name": "Karaman",
+    "lat": 37.1759,
+    "lon": 33.2287
+   },
+   {
+    "plate": 71,
+    "name": "Kırıkkale",
+    "lat": 39.8468,
+    "lon": 33.5153
+   },
+   {
+    "plate": 72,
+    "name": "Batman",
+    "lat": 37.8812,
+    "lon": 41.1351
+   },
+   {
+    "plate": 73,
+    "name": "Şırnak",
+    "lat": 37.5164,
+    "lon": 42.4611
+   },
+   {
+    "plate": 74,
+    "name": "Bartın",
+    "lat": 41.6344,
+    "lon": 32.3375
+   },
+   {
+    "plate": 75,
+    "name": "Ardahan",
+    "lat": 41.1105,
+    "lon": 42.7022
+   },
+   {
+    "plate": 76,
+    "name": "Iğdır",
+    "lat": 39.9237,
+    "lon": 44.045
+   },
+   {
+    "plate": 77,
+    "name": "Yalova",
+    "lat": 40.65,
+    "lon": 29.2667
+   },
+   {
+    "plate": 78,
+    "name": "Karabük",
+    "lat": 41.2061,
+    "lon": 32.6204
+   },
+   {
+    "plate": 79,
+    "name": "Kilis",
+    "lat": 36.7184,
+    "lon": 37.1212
+   },
+   {
+    "plate": 80,
+    "name": "Osmaniye",
+    "lat": 37.0742,
+    "lon": 36.2478
+   },
+   {
+    "plate": 81,
+    "name": "Düzce",
+    "lat": 40.8438,
+    "lon": 31.1565
+   }
+  ],
+  "other.ZAKAT": {
+   "nisabGoldGrams": 80.18,
+   "nisabSilverGrams": 561,
+   "rate": 0.025,
+   "source": "Diyanet İşleri Başkanlığı: nisap 80,18 g altın; zekât oranı 1/40 (VERIFY)"
+  },
+  "time.HIJRI_MONTHS": [
+   {
+    "en": "Muharram",
+    "tr": "Muharrem"
+   },
+   {
+    "en": "Safar",
+    "tr": "Safer"
+   },
+   {
+    "en": "Rabi al-Awwal",
+    "tr": "Rebiülevvel"
+   },
+   {
+    "en": "Rabi al-Thani",
+    "tr": "Rebiülahir"
+   },
+   {
+    "en": "Jumada al-Ula",
+    "tr": "Cemaziyelevvel"
+   },
+   {
+    "en": "Jumada al-Akhirah",
+    "tr": "Cemaziyelahir"
+   },
+   {
+    "en": "Rajab",
+    "tr": "Recep"
+   },
+   {
+    "en": "Shaban",
+    "tr": "Şaban"
+   },
+   {
+    "en": "Ramadan",
+    "tr": "Ramazan"
+   },
+   {
+    "en": "Shawwal",
+    "tr": "Şevval"
+   },
+   {
+    "en": "Dhu al-Qadah",
+    "tr": "Zilkade"
+   },
+   {
+    "en": "Dhu al-Hijjah",
+    "tr": "Zilhicce"
+   }
+  ],
+  "time.HOLIDAY_YEARS": {
+   "from": 2025,
+   "to": 2028
+  },
+  "time.PROVINCES": [
+   {
+    "code": 1,
+    "name": "Adana",
+    "lat": 37,
+    "lon": 35.32
+   },
+   {
+    "code": 2,
+    "name": "Adıyaman",
+    "lat": 37.76,
+    "lon": 38.28
+   },
+   {
+    "code": 3,
+    "name": "Afyonkarahisar",
+    "lat": 38.76,
+    "lon": 30.54
+   },
+   {
+    "code": 4,
+    "name": "Ağrı",
+    "lat": 39.72,
+    "lon": 43.05
+   },
+   {
+    "code": 5,
+    "name": "Amasya",
+    "lat": 40.65,
+    "lon": 35.83
+   },
+   {
+    "code": 6,
+    "name": "Ankara",
+    "lat": 39.93,
+    "lon": 32.86
+   },
+   {
+    "code": 7,
+    "name": "Antalya",
+    "lat": 36.9,
+    "lon": 30.7
+   },
+   {
+    "code": 8,
+    "name": "Artvin",
+    "lat": 41.18,
+    "lon": 41.82
+   },
+   {
+    "code": 9,
+    "name": "Aydın",
+    "lat": 37.85,
+    "lon": 27.84
+   },
+   {
+    "code": 10,
+    "name": "Balıkesir",
+    "lat": 39.65,
+    "lon": 27.88
+   },
+   {
+    "code": 11,
+    "name": "Bilecik",
+    "lat": 40.14,
+    "lon": 29.98
+   },
+   {
+    "code": 12,
+    "name": "Bingöl",
+    "lat": 38.88,
+    "lon": 40.5
+   },
+   {
+    "code": 13,
+    "name": "Bitlis",
+    "lat": 38.4,
+    "lon": 42.11
+   },
+   {
+    "code": 14,
+    "name": "Bolu",
+    "lat": 40.74,
+    "lon": 31.61
+   },
+   {
+    "code": 15,
+    "name": "Burdur",
+    "lat": 37.72,
+    "lon": 30.29
+   },
+   {
+    "code": 16,
+    "name": "Bursa",
+    "lat": 40.19,
+    "lon": 29.06
+   },
+   {
+    "code": 17,
+    "name": "Çanakkale",
+    "lat": 40.15,
+    "lon": 26.41
+   },
+   {
+    "code": 18,
+    "name": "Çankırı",
+    "lat": 40.6,
+    "lon": 33.62
+   },
+   {
+    "code": 19,
+    "name": "Çorum",
+    "lat": 40.55,
+    "lon": 34.95
+   },
+   {
+    "code": 20,
+    "name": "Denizli",
+    "lat": 37.78,
+    "lon": 29.09
+   },
+   {
+    "code": 21,
+    "name": "Diyarbakır",
+    "lat": 37.91,
+    "lon": 40.24
+   },
+   {
+    "code": 22,
+    "name": "Edirne",
+    "lat": 41.68,
+    "lon": 26.56
+   },
+   {
+    "code": 23,
+    "name": "Elazığ",
+    "lat": 38.67,
+    "lon": 39.22
+   },
+   {
+    "code": 24,
+    "name": "Erzincan",
+    "lat": 39.75,
+    "lon": 39.49
+   },
+   {
+    "code": 25,
+    "name": "Erzurum",
+    "lat": 39.9,
+    "lon": 41.27
+   },
+   {
+    "code": 26,
+    "name": "Eskişehir",
+    "lat": 39.78,
+    "lon": 30.52
+   },
+   {
+    "code": 27,
+    "name": "Gaziantep",
+    "lat": 37.07,
+    "lon": 37.38
+   },
+   {
+    "code": 28,
+    "name": "Giresun",
+    "lat": 40.91,
+    "lon": 38.39
+   },
+   {
+    "code": 29,
+    "name": "Gümüşhane",
+    "lat": 40.46,
+    "lon": 39.48
+   },
+   {
+    "code": 30,
+    "name": "Hakkari",
+    "lat": 37.58,
+    "lon": 43.74
+   },
+   {
+    "code": 31,
+    "name": "Hatay",
+    "lat": 36.2,
+    "lon": 36.16
+   },
+   {
+    "code": 32,
+    "name": "Isparta",
+    "lat": 37.76,
+    "lon": 30.55
+   },
+   {
+    "code": 33,
+    "name": "Mersin",
+    "lat": 36.81,
+    "lon": 34.64
+   },
+   {
+    "code": 34,
+    "name": "İstanbul",
+    "lat": 41.01,
+    "lon": 28.98
+   },
+   {
+    "code": 35,
+    "name": "İzmir",
+    "lat": 38.42,
+    "lon": 27.14
+   },
+   {
+    "code": 36,
+    "name": "Kars",
+    "lat": 40.6,
+    "lon": 43.1
+   },
+   {
+    "code": 37,
+    "name": "Kastamonu",
+    "lat": 41.38,
+    "lon": 33.78
+   },
+   {
+    "code": 38,
+    "name": "Kayseri",
+    "lat": 38.73,
+    "lon": 35.48
+   },
+   {
+    "code": 39,
+    "name": "Kırklareli",
+    "lat": 41.73,
+    "lon": 27.22
+   },
+   {
+    "code": 40,
+    "name": "Kırşehir",
+    "lat": 39.15,
+    "lon": 34.16
+   },
+   {
+    "code": 41,
+    "name": "Kocaeli",
+    "lat": 40.77,
+    "lon": 29.92
+   },
+   {
+    "code": 42,
+    "name": "Konya",
+    "lat": 37.87,
+    "lon": 32.48
+   },
+   {
+    "code": 43,
+    "name": "Kütahya",
+    "lat": 39.42,
+    "lon": 29.98
+   },
+   {
+    "code": 44,
+    "name": "Malatya",
+    "lat": 38.35,
+    "lon": 38.31
+   },
+   {
+    "code": 45,
+    "name": "Manisa",
+    "lat": 38.61,
+    "lon": 27.43
+   },
+   {
+    "code": 46,
+    "name": "Kahramanmaraş",
+    "lat": 37.58,
+    "lon": 36.94
+   },
+   {
+    "code": 47,
+    "name": "Mardin",
+    "lat": 37.31,
+    "lon": 40.74
+   },
+   {
+    "code": 48,
+    "name": "Muğla",
+    "lat": 37.22,
+    "lon": 28.36
+   },
+   {
+    "code": 49,
+    "name": "Muş",
+    "lat": 38.75,
+    "lon": 41.51
+   },
+   {
+    "code": 50,
+    "name": "Nevşehir",
+    "lat": 38.62,
+    "lon": 34.71
+   },
+   {
+    "code": 51,
+    "name": "Niğde",
+    "lat": 37.97,
+    "lon": 34.68
+   },
+   {
+    "code": 52,
+    "name": "Ordu",
+    "lat": 40.98,
+    "lon": 37.88
+   },
+   {
+    "code": 53,
+    "name": "Rize",
+    "lat": 41.02,
+    "lon": 40.52
+   },
+   {
+    "code": 54,
+    "name": "Sakarya",
+    "lat": 40.78,
+    "lon": 30.4
+   },
+   {
+    "code": 55,
+    "name": "Samsun",
+    "lat": 41.29,
+    "lon": 36.33
+   },
+   {
+    "code": 56,
+    "name": "Siirt",
+    "lat": 37.93,
+    "lon": 41.94
+   },
+   {
+    "code": 57,
+    "name": "Sinop",
+    "lat": 42.03,
+    "lon": 35.15
+   },
+   {
+    "code": 58,
+    "name": "Sivas",
+    "lat": 39.75,
+    "lon": 37.02
+   },
+   {
+    "code": 59,
+    "name": "Tekirdağ",
+    "lat": 40.98,
+    "lon": 27.51
+   },
+   {
+    "code": 60,
+    "name": "Tokat",
+    "lat": 40.31,
+    "lon": 36.55
+   },
+   {
+    "code": 61,
+    "name": "Trabzon",
+    "lat": 41,
+    "lon": 39.72
+   },
+   {
+    "code": 62,
+    "name": "Tunceli",
+    "lat": 39.11,
+    "lon": 39.55
+   },
+   {
+    "code": 63,
+    "name": "Şanlıurfa",
+    "lat": 37.16,
+    "lon": 38.79
+   },
+   {
+    "code": 64,
+    "name": "Uşak",
+    "lat": 38.68,
+    "lon": 29.41
+   },
+   {
+    "code": 65,
+    "name": "Van",
+    "lat": 38.5,
+    "lon": 43.38
+   },
+   {
+    "code": 66,
+    "name": "Yozgat",
+    "lat": 39.82,
+    "lon": 34.81
+   },
+   {
+    "code": 67,
+    "name": "Zonguldak",
+    "lat": 41.45,
+    "lon": 31.79
+   },
+   {
+    "code": 68,
+    "name": "Aksaray",
+    "lat": 38.37,
+    "lon": 34.03
+   },
+   {
+    "code": 69,
+    "name": "Bayburt",
+    "lat": 40.26,
+    "lon": 40.23
+   },
+   {
+    "code": 70,
+    "name": "Karaman",
+    "lat": 37.18,
+    "lon": 33.22
+   },
+   {
+    "code": 71,
+    "name": "Kırıkkale",
+    "lat": 39.85,
+    "lon": 33.51
+   },
+   {
+    "code": 72,
+    "name": "Batman",
+    "lat": 37.88,
+    "lon": 41.13
+   },
+   {
+    "code": 73,
+    "name": "Şırnak",
+    "lat": 37.52,
+    "lon": 42.46
+   },
+   {
+    "code": 74,
+    "name": "Bartın",
+    "lat": 41.64,
+    "lon": 32.34
+   },
+   {
+    "code": 75,
+    "name": "Ardahan",
+    "lat": 41.11,
+    "lon": 42.7
+   },
+   {
+    "code": 76,
+    "name": "Iğdır",
+    "lat": 39.92,
+    "lon": 44.04
+   },
+   {
+    "code": 77,
+    "name": "Yalova",
+    "lat": 40.66,
+    "lon": 29.27
+   },
+   {
+    "code": 78,
+    "name": "Karabük",
+    "lat": 41.2,
+    "lon": 32.62
+   },
+   {
+    "code": 79,
+    "name": "Kilis",
+    "lat": 36.72,
+    "lon": 37.12
+   },
+   {
+    "code": 80,
+    "name": "Osmaniye",
+    "lat": 37.07,
+    "lon": 36.25
+   },
+   {
+    "code": 81,
+    "name": "Düzce",
+    "lat": 40.84,
+    "lon": 31.16
+   }
+  ],
+  "time.RAMADAN_START": {
+   "2025": "2025-03-01",
+   "2026": "2026-02-19",
+   "2027": "2027-02-08",
+   "2028": "2028-01-28"
+  },
+  "time.RELIGIOUS": {
+   "2025": {
+    "fitr": "2025-03-30",
+    "adha": "2025-06-06"
+   },
+   "2026": {
+    "fitr": "2026-03-20",
+    "adha": "2026-05-27"
+   },
+   "2027": {
+    "fitr": "2027-03-09",
+    "adha": "2027-05-16"
+   },
+   "2028": {
+    "fitr": "2028-02-26",
+    "adha": "2028-05-05"
+   }
+  }
+ }
+}

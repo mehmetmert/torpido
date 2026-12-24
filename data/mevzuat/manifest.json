@@ -1,0 +1,2050 @@
+{
+ "schema": 1,
+ "generatedAt": "2026-12-24T10:23:14.345Z",
+ "areas": [
+  {
+   "id": "anayasa",
+   "en": "Constitutional & administrative",
+   "tr": "Anayasa ve idare"
+  },
+  {
+   "id": "ceza",
+   "en": "Criminal",
+   "tr": "Ceza"
+  },
+  {
+   "id": "medeni",
+   "en": "Civil & obligations",
+   "tr": "Medeni ve borçlar"
+  },
+  {
+   "id": "usul",
+   "en": "Procedure & enforcement",
+   "tr": "Usul ve icra"
+  },
+  {
+   "id": "ticaret",
+   "en": "Commercial",
+   "tr": "Ticaret"
+  },
+  {
+   "id": "deniz",
+   "en": "Maritime",
+   "tr": "Deniz"
+  },
+  {
+   "id": "is",
+   "en": "Labour & social security",
+   "tr": "İş ve sosyal güvenlik"
+  },
+  {
+   "id": "vergi",
+   "en": "Tax",
+   "tr": "Vergi"
+  },
+  {
+   "id": "yargi",
+   "en": "Judiciary & profession",
+   "tr": "Yargı teşkilatı ve meslek"
+  },
+  {
+   "id": "diger",
+   "en": "Other",
+   "tr": "Diğer"
+  }
+ ],
+ "laws": [
+  {
+   "id": "1-2709",
+   "no": "2709",
+   "title": "Türkiye Cumhuriyeti Anayasası",
+   "abbr": [
+    "anayasa",
+    "ay"
+   ],
+   "area": "anayasa",
+   "meta": {
+    "number": "2709",
+    "accepted": "18/10/1982",
+    "rgDate": "9/11/1982",
+    "rgNo": "17863",
+    "tertip": 5
+   },
+   "articles": 198,
+   "size": 219399,
+   "hash": "09969495845756c9",
+   "updatedAt": "2026-12-19T17:38:45.146Z",
+   "changed": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "52",
+    "53",
+    "54",
+    "55",
+    "56",
+    "57",
+    "58",
+    "59",
+    "60",
+    "61",
+    "62",
+    "63",
+    "64",
+    "65",
+    "66",
+    "67",
+    "68",
+    "69",
+    "70",
+    "71",
+    "72",
+    "73",
+    "74",
+    "75",
+    "76",
+    "77",
+    "78",
+    "79",
+    "80",
+    "81",
+    "82",
+    "83",
+    "84",
+    "85",
+    "86",
+    "87",
+    "88",
+    "89",
+    "90",
+    "91",
+    "92",
+    "93",
+    "94",
+    "95",
+    "96",
+    "97",
+    "98",
+    "99",
+    "100",
+    "101",
+    "102",
+    "103",
+    "104",
+    "105",
+    "106",
+    "107",
+    "108",
+    "109",
+    "110",
+    "111",
+    "112",
+    "113",
+    "114",
+    "115",
+    "116",
+    "117",
+    "118",
+    "119",
+    "120",
+    "121",
+    "122",
+    "123",
+    "124",
+    "125",
+    "126",
+    "127",
+    "128",
+    "129",
+    "130",
+    "131",
+    "132",
+    "133",
+    "134",
+    "135",
+    "136",
+    "137",
+    "138",
+    "139",
+    "140",
+    "141",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146",
+    "147",
+    "148",
+    "149",
+    "150",
+    "151",
+    "152",
+    "153",
+    "154",
+    "155",
+    "156",
+    "157",
+    "158",
+    "159",
+    "160",
+    "161",
+    "162",
+    "163",
+    "164",
+    "165",
+    "166",
+    "167",
+    "168",
+    "169",
+    "170",
+    "171",
+    "172",
+    "173",
+    "174",
+    "gecici-1",
+    "gecici-2",
+    "gecici-3",
+    "gecici-4",
+    "gecici-5",
+    "gecici-6",
+    "gecici-7",
+    "gecici-8",
+    "gecici-9",
+    "gecici-10",
+    "gecici-11",
+    "gecici-12",
+    "gecici-13",
+    "gecici-14",
+    "gecici-15",
+    "gecici-16",
+    "gecici-17",
+    "gecici-18",
+    "gecici-19",
+    "gecici-20",
+    "gecici-21",
+    "175",
+    "176",
+    "177",
+    "75~2",
+    "143~2"
+   ]
+  },
+  {
+   "id": "1-2577",
+   "no": "2577",
+   "title": "İdari Yargılama Usulü Kanunu",
+   "abbr": [
+    "iyuk"
+   ],
+   "area": "anayasa",
+   "meta": {
+    "number": "2577",
+    "accepted": "6/1/1982",
+    "rgDate": "20/1/1982",
+    "rgNo": "17580",
+    "tertip": 5
+   },
+   "articles": 82,
+   "size": 106890,
+   "hash": "ac692c3fc646f658",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-6216",
+   "no": "6216",
+   "title": "Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun",
+   "abbr": [
+    "aymk"
+   ],
+   "area": "anayasa",
+   "meta": {
+    "number": "6216",
+    "accepted": "30/3/2011",
+    "rgDate": "3/4/2011",
+    "rgNo": "27894",
+    "tertip": 5
+   },
+   "articles": 81,
+   "size": 101807,
+   "hash": "ef3b37bc07aef777",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-657",
+   "no": "657",
+   "title": "Devlet Memurları Kanunu",
+   "abbr": [
+    "dmk"
+   ],
+   "area": "anayasa",
+   "meta": {
+    "number": "657",
+    "accepted": "14/7/1965",
+    "rgDate": "23/7/1965",
+    "rgNo": "12056",
+    "tertip": 5
+   },
+   "articles": 373,
+   "size": 564402,
+   "hash": "ae49a6a2b727f91d",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-4483",
+   "no": "4483",
+   "title": "Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun",
+   "abbr": [
+    "mdkgyhk"
+   ],
+   "area": "anayasa",
+   "meta": {
+    "number": "4483",
+    "accepted": "2/12/1999",
+    "rgDate": "4/12/1999",
+    "rgNo": "23896",
+    "tertip": 5
+   },
+   "articles": 25,
+   "size": 20594,
+   "hash": "922643e6554bcc80",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-2942",
+   "no": "2942",
+   "title": "Kamulaştırma Kanunu",
+   "abbr": [
+    "kamulastirma"
+   ],
+   "area": "anayasa",
+   "meta": {
+    "number": "2942",
+    "accepted": "4/11/1983",
+    "rgDate": "8/11/1983",
+    "rgNo": "18215",
+    "tertip": 5
+   },
+   "articles": 69,
+   "size": 97353,
+   "hash": "75b3897794e10ef1",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-4734",
+   "no": "4734",
+   "title": "Kamu İhale Kanunu",
+   "abbr": [
+    "kik"
+   ],
+   "area": "anayasa",
+   "meta": {
+    "number": null,
+    "accepted": "4/1/2002",
+    "rgDate": "22/1/2002",
+    "rgNo": "24648",
+    "tertip": 5
+   },
+   "articles": 104,
+   "size": 230591,
+   "hash": "4235c034cb428569",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-3194",
+   "no": "3194",
+   "title": "İmar Kanunu",
+   "abbr": [
+    "imar"
+   ],
+   "area": "anayasa",
+   "meta": {
+    "number": "3194",
+    "accepted": "3/5/1985",
+    "rgDate": "9/5/1985",
+    "rgNo": "18749",
+    "tertip": 5
+   },
+   "articles": 86,
+   "size": 175310,
+   "hash": "fe0847c0e711da34",
+   "updatedAt": "2026-12-17T09:49:42.249Z",
+   "changed": [
+    "18",
+    "21",
+    "22",
+    "23",
+    "27",
+    "28",
+    "30",
+    "32",
+    "42",
+    "ek-1",
+    "ek-3",
+    "ek-8",
+    "gecici-11",
+    "gecici-16",
+    "gecici-24"
+   ]
+  },
+  {
+   "id": "1-5393",
+   "no": "5393",
+   "title": "Belediye Kanunu",
+   "abbr": [
+    "belediye"
+   ],
+   "area": "anayasa",
+   "meta": {
+    "number": "5393",
+    "accepted": "3/7/2005",
+    "rgDate": "13/7/2005",
+    "rgNo": "25874",
+    "tertip": 5
+   },
+   "articles": 101,
+   "size": 148325,
+   "hash": "f6f13e88c2053da3",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-4982",
+   "no": "4982",
+   "title": "Bilgi Edinme Hakkı Kanunu",
+   "abbr": [
+    "bedk"
+   ],
+   "area": "anayasa",
+   "meta": {
+    "number": "4982",
+    "accepted": "9/10/2003",
+    "rgDate": "24/10/2003",
+    "rgNo": "25269",
+    "tertip": 5
+   },
+   "articles": 33,
+   "size": 20558,
+   "hash": "b4491f5eef097b52",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-6698",
+   "no": "6698",
+   "title": "Kişisel Verilerin Korunması Kanunu",
+   "abbr": [
+    "kvkk"
+   ],
+   "area": "anayasa",
+   "meta": {
+    "number": "6698",
+    "accepted": "24/3/2016",
+    "rgDate": "7/4/2016",
+    "rgNo": "29677",
+    "tertip": 5
+   },
+   "articles": 36,
+   "size": 55374,
+   "hash": "debfda98ba68165c",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-5237",
+   "no": "5237",
+   "title": "Türk Ceza Kanunu",
+   "abbr": [
+    "tck"
+   ],
+   "area": "ceza",
+   "meta": {
+    "number": "5237",
+    "accepted": "26/9/2004",
+    "rgDate": "12/10/2004",
+    "rgNo": "25611",
+    "tertip": 5
+   },
+   "articles": 349,
+   "size": 321930,
+   "hash": "e5fe01d5a80ad29f",
+   "updatedAt": "2026-12-05T20:42:39.538Z",
+   "changed": []
+  },
+  {
+   "id": "1-5271",
+   "no": "5271",
+   "title": "Ceza Muhakemesi Kanunu",
+   "abbr": [
+    "cmk"
+   ],
+   "area": "ceza",
+   "meta": {
+    "number": "5271",
+    "accepted": "4/12/2004",
+    "rgDate": "17/12/2004",
+    "rgNo": "25673",
+    "tertip": 5
+   },
+   "articles": 349,
+   "size": 387510,
+   "hash": "c59146b05d349943",
+   "updatedAt": "2026-12-18T18:08:06.754Z",
+   "changed": [
+    "82",
+    "91",
+    "100",
+    "102",
+    "104",
+    "108",
+    "109",
+    "110",
+    "116",
+    "128",
+    "129",
+    "133",
+    "135",
+    "137",
+    "140",
+    "141",
+    "142",
+    "144",
+    "151",
+    "158",
+    "161",
+    "164",
+    "169",
+    "170",
+    "171",
+    "172",
+    "173",
+    "188",
+    "202",
+    "226",
+    "227",
+    "232",
+    "233",
+    "234",
+    "239",
+    "247",
+    "248",
+    "250",
+    "251",
+    "253",
+    "254",
+    "268",
+    "272",
+    "273",
+    "276",
+    "277",
+    "280",
+    "281",
+    "282",
+    "283",
+    "285",
+    "286",
+    "291",
+    "296",
+    "297",
+    "299",
+    "307",
+    "308/a",
+    "309",
+    "310",
+    "311",
+    "319",
+    "320",
+    "gecici-5",
+    "334"
+   ]
+  },
+  {
+   "id": "1-5275",
+   "no": "5275",
+   "title": "Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun",
+   "abbr": [
+    "infaz",
+    "cgtihk"
+   ],
+   "area": "ceza",
+   "meta": {
+    "number": "5275",
+    "accepted": "13/12/2004",
+    "rgDate": "29/12/2004",
+    "rgNo": "25685",
+    "tertip": 5
+   },
+   "articles": 139,
+   "size": 219260,
+   "hash": "ae091fa1cee78ad1",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-5326",
+   "no": "5326",
+   "title": "Kabahatler Kanunu",
+   "abbr": [
+    "kabahatler",
+    "kk"
+   ],
+   "area": "ceza",
+   "meta": {
+    "number": "5326",
+    "accepted": "30/3/2005",
+    "rgDate": "31/3/2005",
+    "rgNo": "25772",
+    "tertip": 5
+   },
+   "articles": 53,
+   "size": 47609,
+   "hash": "1264759c51271929",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-2559",
+   "no": "2559",
+   "title": "Polis Vazife ve Salâhiyet Kanunu",
+   "abbr": [
+    "pvsk"
+   ],
+   "area": "ceza",
+   "meta": {
+    "number": "2559",
+    "accepted": "4/7/1934",
+    "rgDate": "14/7/1934",
+    "rgNo": "2751",
+    "tertip": 3
+   },
+   "articles": 40,
+   "size": 57285,
+   "hash": "bdd610b2a0171d1c",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-6136",
+   "no": "6136",
+   "title": "Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Kanun",
+   "abbr": [
+    "ateslisilahlar"
+   ],
+   "area": "ceza",
+   "meta": {
+    "number": "6136",
+    "accepted": "10/7/1953",
+    "rgDate": "15/7/1953",
+    "rgNo": "8458",
+    "tertip": 3
+   },
+   "articles": 41,
+   "size": 62307,
+   "hash": "b70dbd72672a2d28",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-5395",
+   "no": "5395",
+   "title": "Çocuk Koruma Kanunu",
+   "abbr": [
+    "ckk"
+   ],
+   "area": "ceza",
+   "meta": {
+    "number": "5395",
+    "accepted": "3/7/2005",
+    "rgDate": "15/7/2005",
+    "rgNo": "25876",
+    "tertip": 5
+   },
+   "articles": 63,
+   "size": 76028,
+   "hash": "b40afd9d8bcae1e3",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-6284",
+   "no": "6284",
+   "title": "Ailenin Korunması ve Kadına Karşı Şiddetin Önlenmesine Dair Kanun",
+   "abbr": [
+    "6284"
+   ],
+   "area": "ceza",
+   "meta": {
+    "number": "6284",
+    "accepted": "8/3/2012",
+    "rgDate": "20/3/2012",
+    "rgNo": "28239",
+    "tertip": 5
+   },
+   "articles": 26,
+   "size": 29733,
+   "hash": "54c7b10e467c0de5",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-3713",
+   "no": "3713",
+   "title": "Terörle Mücadele Kanunu",
+   "abbr": [
+    "temk",
+    "terorle"
+   ],
+   "area": "ceza",
+   "meta": {
+    "number": "3713",
+    "accepted": "12/4/1991",
+    "rgDate": "12/4/1991",
+    "rgNo": "20843",
+    "tertip": 5
+   },
+   "articles": 52,
+   "size": 86821,
+   "hash": "83cd50502ad38b28",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-5607",
+   "no": "5607",
+   "title": "Kaçakçılıkla Mücadele Kanunu",
+   "abbr": [
+    "kacakcilik"
+   ],
+   "area": "ceza",
+   "meta": {
+    "number": "5607",
+    "accepted": "21/3/2007",
+    "rgDate": "31/3/2007",
+    "rgNo": "26479",
+    "tertip": 5
+   },
+   "articles": 43,
+   "size": 64056,
+   "hash": "6550bca54b504014",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-2911",
+   "no": "2911",
+   "title": "Toplantı ve Gösteri Yürüyüşleri Kanunu",
+   "abbr": [
+    "tgyk"
+   ],
+   "area": "ceza",
+   "meta": {
+    "number": "2911",
+    "accepted": "6/10/1983",
+    "rgDate": "8/10/1983",
+    "rgNo": "18185",
+    "tertip": 5
+   },
+   "articles": 45,
+   "size": 37363,
+   "hash": "26e9b4db2910e0fc",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-4721",
+   "no": "4721",
+   "title": "Türk Medeni Kanunu",
+   "abbr": [
+    "tmk",
+    "medeni"
+   ],
+   "area": "medeni",
+   "meta": {
+    "number": "4721",
+    "accepted": "22/11/2001",
+    "rgDate": null,
+    "rgNo": "24607",
+    "tertip": 5
+   },
+   "articles": 1031,
+   "size": 485245,
+   "hash": "006a2bad55771344",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-4722",
+   "no": "4722",
+   "title": "Türk Medeni Kanununun Yürürlüğü ve Uygulama Şekli Hakkında Kanun",
+   "abbr": [
+    "tmkyuk"
+   ],
+   "area": "medeni",
+   "meta": {
+    "number": "4722",
+    "accepted": "3/12/2001",
+    "rgDate": "8/12/2001",
+    "rgNo": "246007",
+    "tertip": 5
+   },
+   "articles": 25,
+   "size": 10959,
+   "hash": "277397959a74d5f8",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-6098",
+   "no": "6098",
+   "title": "Türk Borçlar Kanunu",
+   "abbr": [
+    "tbk",
+    "borclar"
+   ],
+   "area": "medeni",
+   "meta": {
+    "number": "6098",
+    "accepted": "11/1/2011",
+    "rgDate": "4/2/2011",
+    "rgNo": "27836",
+    "tertip": 5
+   },
+   "articles": 642,
+   "size": 326682,
+   "hash": "e7edea9462d1b15d",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-634",
+   "no": "634",
+   "title": "Kat Mülkiyeti Kanunu",
+   "abbr": [
+    "kmk"
+   ],
+   "area": "medeni",
+   "meta": {
+    "number": "634",
+    "accepted": "23/6/1965",
+    "rgDate": "2/7/1965",
+    "rgNo": "12038",
+    "tertip": 5
+   },
+   "articles": 88,
+   "size": 95154,
+   "hash": "f0ffa6ff527aee84",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-2644",
+   "no": "2644",
+   "title": "Tapu Kanunu",
+   "abbr": [
+    "tapu"
+   ],
+   "area": "medeni",
+   "meta": {
+    "number": "2644",
+    "accepted": "22/12/1934",
+    "rgDate": "29/12/1934",
+    "rgNo": "2892",
+    "tertip": 3
+   },
+   "articles": 48,
+   "size": 33392,
+   "hash": "1a6da274dbb9a16a",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-3402",
+   "no": "3402",
+   "title": "Kadastro Kanunu",
+   "abbr": [
+    "kadastro"
+   ],
+   "area": "medeni",
+   "meta": {
+    "number": "3402",
+    "accepted": "21/6/1987",
+    "rgDate": "9/7/1987",
+    "rgNo": "19512",
+    "tertip": 5
+   },
+   "articles": 70,
+   "size": 72064,
+   "hash": "be8e9d209629f0ff",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-6502",
+   "no": "6502",
+   "title": "Tüketicinin Korunması Hakkında Kanun",
+   "abbr": [
+    "tkhk"
+   ],
+   "area": "medeni",
+   "meta": {
+    "number": "6502",
+    "accepted": "7/11/2013",
+    "rgDate": "28/11/2013",
+    "rgNo": "28835",
+    "tertip": 5
+   },
+   "articles": 95,
+   "size": 154007,
+   "hash": "499dcd852e1ba307",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-5718",
+   "no": "5718",
+   "title": "Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun",
+   "abbr": [
+    "mohuk"
+   ],
+   "area": "medeni",
+   "meta": {
+    "number": "5718",
+    "accepted": "27/11/2007",
+    "rgDate": "12/12/2007",
+    "rgNo": "26728",
+    "tertip": 5
+   },
+   "articles": 66,
+   "size": 38070,
+   "hash": "cda22a9a27375977",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-5490",
+   "no": "5490",
+   "title": "Nüfus Hizmetleri Kanunu",
+   "abbr": [
+    "nhk"
+   ],
+   "area": "medeni",
+   "meta": {
+    "number": "5490",
+    "accepted": "25/4/2006",
+    "rgDate": "29/4/2006",
+    "rgNo": "26153",
+    "tertip": 5
+   },
+   "articles": 93,
+   "size": 84087,
+   "hash": "f2411cb4a05d2b7e",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-6100",
+   "no": "6100",
+   "title": "Hukuk Muhakemeleri Kanunu",
+   "abbr": [
+    "hmk"
+   ],
+   "area": "usul",
+   "meta": {
+    "number": "6100",
+    "accepted": "12/1/2011",
+    "rgDate": "4/2/2011",
+    "rgNo": "27836",
+    "tertip": 5
+   },
+   "articles": 445,
+   "size": 312081,
+   "hash": "c783d4960570ffbf",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-2004",
+   "no": "2004",
+   "title": "İcra ve İflas Kanunu",
+   "abbr": [
+    "iik",
+    "icra"
+   ],
+   "area": "usul",
+   "meta": {
+    "number": "2004",
+    "accepted": "9/6/1932",
+    "rgDate": "19/6/1932",
+    "rgNo": "2128",
+    "tertip": 3
+   },
+   "articles": 494,
+   "size": 469436,
+   "hash": "76b55595577c1b5a",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-6325",
+   "no": "6325",
+   "title": "Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu",
+   "abbr": [
+    "huak",
+    "arabuluculuk"
+   ],
+   "area": "usul",
+   "meta": {
+    "number": "6325",
+    "accepted": "7/6/2012",
+    "rgDate": "22/6/2012",
+    "rgNo": "28331",
+    "tertip": 5
+   },
+   "articles": 45,
+   "size": 51782,
+   "hash": "19098eda23f19a3c",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-7201",
+   "no": "7201",
+   "title": "Tebligat Kanunu",
+   "abbr": [
+    "tebligat"
+   ],
+   "area": "usul",
+   "meta": {
+    "number": "7201",
+    "accepted": "11/2/1959",
+    "rgDate": "19/2/1959",
+    "rgNo": "10139",
+    "tertip": 3
+   },
+   "articles": 71,
+   "size": 45219,
+   "hash": "f30974a73f8c9cda",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-492",
+   "no": "492",
+   "title": "Harçlar Kanunu",
+   "abbr": [
+    "harclar"
+   ],
+   "area": "usul",
+   "meta": {
+    "number": "492",
+    "accepted": "2/7/1964",
+    "rgDate": "17/7/1964",
+    "rgNo": "11756",
+    "tertip": 5
+   },
+   "articles": 160,
+   "size": 222356,
+   "hash": "80531bcb3775b3bd",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-6102",
+   "no": "6102",
+   "title": "Türk Ticaret Kanunu",
+   "abbr": [
+    "ttk"
+   ],
+   "area": "ticaret",
+   "meta": {
+    "number": "6102",
+    "accepted": "13/1/2011",
+    "rgDate": "14/2/2011",
+    "rgNo": "27846",
+    "tertip": 5
+   },
+   "articles": 1551,
+   "size": 1141879,
+   "hash": "b4ab5d12f9c02148",
+   "updatedAt": "2026-12-21T21:41:13.440Z",
+   "changed": [
+    "33",
+    "38",
+    "51",
+    "562",
+    "1534"
+   ]
+  },
+  {
+   "id": "1-6103",
+   "no": "6103",
+   "title": "Türk Ticaret Kanununun Yürürlüğü ve Uygulama Şekli Hakkında Kanun",
+   "abbr": [
+    "ttkyuk"
+   ],
+   "area": "ticaret",
+   "meta": {
+    "number": "6103",
+    "accepted": "14/1/2011",
+    "rgDate": "14/2/2011",
+    "rgNo": "27846",
+    "tertip": 5
+   },
+   "articles": 44,
+   "size": 33068,
+   "hash": "bdb888374c87937c",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-5941",
+   "no": "5941",
+   "title": "Çek Kanunu",
+   "abbr": [
+    "cek"
+   ],
+   "area": "ticaret",
+   "meta": {
+    "number": "5941",
+    "accepted": "14/12/2009",
+    "rgDate": "20/12/2009",
+    "rgNo": "27438",
+    "tertip": 5
+   },
+   "articles": 16,
+   "size": 38215,
+   "hash": "efbe14de4744a7d1",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-6362",
+   "no": "6362",
+   "title": "Sermaye Piyasası Kanunu",
+   "abbr": [
+    "spk"
+   ],
+   "area": "ticaret",
+   "meta": {
+    "number": "6362",
+    "accepted": "6/12/2012",
+    "rgDate": "30/12/2012",
+    "rgNo": "28513",
+    "tertip": 5
+   },
+   "articles": 171,
+   "size": 354105,
+   "hash": "75032758db97333e",
+   "updatedAt": "2026-12-17T09:49:42.249Z",
+   "changed": [
+    "35/b",
+    "35/c",
+    "57",
+    "65",
+    "74",
+    "75",
+    "76",
+    "84",
+    "91",
+    "99",
+    "99/a",
+    "101",
+    "103",
+    "106",
+    "107",
+    "110",
+    "120",
+    "126",
+    "129",
+    "130",
+    "137",
+    "138",
+    "gecici-3"
+   ]
+  },
+  {
+   "id": "1-5411",
+   "no": "5411",
+   "title": "Bankacılık Kanunu",
+   "abbr": [
+    "bankacilik"
+   ],
+   "area": "ticaret",
+   "meta": {
+    "number": "5411",
+    "accepted": "19/10/2005",
+    "rgDate": "1/11/2005",
+    "rgNo": "25983",
+    "tertip": 5
+   },
+   "articles": 208,
+   "size": 363623,
+   "hash": "3b6837ffdf1b4e0c",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-5684",
+   "no": "5684",
+   "title": "Sigortacılık Kanunu",
+   "abbr": [
+    "sigortacilik"
+   ],
+   "area": "ticaret",
+   "meta": {
+    "number": "5684",
+    "accepted": "3/6/2007",
+    "rgDate": "14/6/2007",
+    "rgNo": "26552",
+    "tertip": 5
+   },
+   "articles": 70,
+   "size": 179010,
+   "hash": "ea73fec6312ac69d",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-6769",
+   "no": "6769",
+   "title": "Sınai Mülkiyet Kanunu",
+   "abbr": [
+    "smk"
+   ],
+   "area": "ticaret",
+   "meta": {
+    "number": "6769",
+    "accepted": "22/12/2016",
+    "rgDate": "10/1/2017",
+    "rgNo": "29944",
+    "tertip": 5
+   },
+   "articles": 180,
+   "size": 266299,
+   "hash": "44d9398884e357ea",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-5846",
+   "no": "5846",
+   "title": "Fikir ve Sanat Eserleri Kanunu",
+   "abbr": [
+    "fsek"
+   ],
+   "area": "ticaret",
+   "meta": {
+    "number": "5846",
+    "accepted": "5/12/1951",
+    "rgDate": "13/12/1951",
+    "rgNo": "7981",
+    "tertip": 3
+   },
+   "articles": 115,
+   "size": 132667,
+   "hash": "ca17235f92603660",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-4054",
+   "no": "4054",
+   "title": "Rekabetin Korunması Hakkında Kanun",
+   "abbr": [
+    "rkhk",
+    "rekabet"
+   ],
+   "area": "ticaret",
+   "meta": {
+    "number": "4054",
+    "accepted": "7/12/1994",
+    "rgDate": "13/12/1994",
+    "rgNo": "22140",
+    "tertip": 5
+   },
+   "articles": 72,
+   "size": 75681,
+   "hash": "d5911e85b28da6bc",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-6563",
+   "no": "6563",
+   "title": "Elektronik Ticaretin Düzenlenmesi Hakkında Kanun",
+   "abbr": [
+    "etk"
+   ],
+   "area": "ticaret",
+   "meta": {
+    "number": "6563",
+    "accepted": "23/10/2014",
+    "rgDate": "5/11/2014",
+    "rgNo": "29166",
+    "tertip": 5
+   },
+   "articles": 22,
+   "size": 57098,
+   "hash": "8ce1a465f57f993a",
+   "updatedAt": "2026-12-18T18:08:06.754Z",
+   "changed": [
+    "16"
+   ]
+  },
+  {
+   "id": "1-6361",
+   "no": "6361",
+   "title": "Finansal Kiralama, Faktoring, Finansman ve Tasarruf Finansman Şirketleri Kanunu",
+   "abbr": [
+    "fkfffsk"
+   ],
+   "area": "ticaret",
+   "meta": {
+    "number": "6361",
+    "accepted": "21/11/2012",
+    "rgDate": "13/12/2012",
+    "rgNo": "28496",
+    "tertip": 5
+   },
+   "articles": 68,
+   "size": 99103,
+   "hash": "6e41f246a9ae7f8f",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-5464",
+   "no": "5464",
+   "title": "Banka Kartları ve Kredi Kartları Kanunu",
+   "abbr": [
+    "bkkk"
+   ],
+   "area": "ticaret",
+   "meta": {
+    "number": "5464",
+    "accepted": "23/2/2006",
+    "rgDate": "1/3/2006",
+    "rgNo": "26095",
+    "tertip": 5
+   },
+   "articles": 55,
+   "size": 55262,
+   "hash": "d72cc123803166ff",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-815",
+   "no": "815",
+   "title": "Türkiye Sahillerinde Nakliyatı Bahriye (Kabotaj) ve Limanlarla Karasuları Dahilinde İcrayı San'at ve Ticaret Hakkında Kanun",
+   "abbr": [
+    "kabotaj"
+   ],
+   "area": "deniz",
+   "meta": {
+    "number": "815",
+    "accepted": "19/4/1926",
+    "rgDate": "29/4/1926",
+    "rgNo": "359",
+    "tertip": 3
+   },
+   "articles": 7,
+   "size": 4729,
+   "hash": "ad47d6377d9deda5",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-618",
+   "no": "618",
+   "title": "Limanlar Kanunu",
+   "abbr": [
+    "limanlar"
+   ],
+   "area": "deniz",
+   "meta": {
+    "number": "618",
+    "accepted": "14/4/1341",
+    "rgDate": "20/4/1341",
+    "rgNo": "95",
+    "tertip": 3
+   },
+   "articles": 24,
+   "size": 23362,
+   "hash": "f7ee7e8cd70c619e",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-5312",
+   "no": "5312",
+   "title": "Deniz Çevresinin Petrol ve Diğer Zararlı Maddelerle Kirlenmesinde Acil Durumlarda Müdahale ve Zararların Tazmini Esaslarına İlişkin Kanun",
+   "abbr": [
+    "5312"
+   ],
+   "area": "deniz",
+   "meta": {
+    "number": "5312",
+    "accepted": "3/3/2005",
+    "rgDate": "11/3/2005",
+    "rgNo": "25752",
+    "tertip": 5
+   },
+   "articles": 30,
+   "size": 28487,
+   "hash": "144cc10ae3b922aa",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-4490",
+   "no": "4490",
+   "title": "Türk Uluslararası Gemi Sicili Kanunu",
+   "abbr": [
+    "tugs"
+   ],
+   "area": "deniz",
+   "meta": {
+    "number": "4490",
+    "accepted": "16/12/1999",
+    "rgDate": "21/12/1999",
+    "rgNo": "23913",
+    "tertip": 5
+   },
+   "articles": 20,
+   "size": 16892,
+   "hash": "a20c0eb264f38d56",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-854",
+   "no": "854",
+   "title": "Deniz İş Kanunu",
+   "abbr": [
+    "dik",
+    "denizis"
+   ],
+   "area": "deniz",
+   "meta": {
+    "number": "854",
+    "accepted": "20/4/1967",
+    "rgDate": "29/4/1967",
+    "rgNo": "12586",
+    "tertip": 5
+   },
+   "articles": 62,
+   "size": 52169,
+   "hash": "1225f9b9826cf2c3",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-4857",
+   "no": "4857",
+   "title": "İş Kanunu",
+   "abbr": [
+    "ik",
+    "is"
+   ],
+   "area": "is",
+   "meta": {
+    "number": "4857",
+    "accepted": "22/5/2003",
+    "rgDate": "10/6/2003",
+    "rgNo": "25134",
+    "tertip": 5
+   },
+   "articles": 136,
+   "size": 164371,
+   "hash": "8b5325ece0bd035b",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-1475",
+   "no": "1475",
+   "title": "İş Kanunu (1475, yürürlükteki 14. madde)",
+   "abbr": [
+    "1475"
+   ],
+   "area": "is",
+   "meta": {
+    "number": "1475",
+    "accepted": "25/8/1971",
+    "rgDate": "1/9/1971",
+    "rgNo": "13943",
+    "tertip": 5
+   },
+   "articles": 6,
+   "size": 11622,
+   "hash": "281ec6d83927ffc7",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-5510",
+   "no": "5510",
+   "title": "Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+   "abbr": [
+    "ssgss",
+    "5510"
+   ],
+   "area": "is",
+   "meta": {
+    "number": "5510",
+    "accepted": "31/5/2006",
+    "rgDate": "16/6/2006",
+    "rgNo": "26200",
+    "tertip": 5
+   },
+   "articles": 248,
+   "size": 799444,
+   "hash": "32846058e47be592",
+   "updatedAt": "2026-12-24T10:23:14.345Z",
+   "changed": [
+    "gecici-108"
+   ]
+  },
+  {
+   "id": "1-6356",
+   "no": "6356",
+   "title": "Sendikalar ve Toplu İş Sözleşmesi Kanunu",
+   "abbr": [
+    "stisk"
+   ],
+   "area": "is",
+   "meta": {
+    "number": "6356",
+    "accepted": "18/10/2012",
+    "rgDate": "7/11/2012",
+    "rgNo": "28460",
+    "tertip": 5
+   },
+   "articles": 92,
+   "size": 111843,
+   "hash": "d088e35026b86b19",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-7036",
+   "no": "7036",
+   "title": "İş Mahkemeleri Kanunu",
+   "abbr": [
+    "imk"
+   ],
+   "area": "is",
+   "meta": {
+    "number": "7036",
+    "accepted": "12/10/2017",
+    "rgDate": "25/10/2017",
+    "rgNo": "30221",
+    "tertip": 5
+   },
+   "articles": 14,
+   "size": 18357,
+   "hash": "669855e39bf2be5c",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-6331",
+   "no": "6331",
+   "title": "İş Sağlığı ve Güvenliği Kanunu",
+   "abbr": [
+    "isgk"
+   ],
+   "area": "is",
+   "meta": {
+    "number": "6331",
+    "accepted": "20/6/2012",
+    "rgDate": "30/6/2012",
+    "rgNo": "28339",
+    "tertip": 5
+   },
+   "articles": 52,
+   "size": 80895,
+   "hash": "79d04481f63f39bf",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-4447",
+   "no": "4447",
+   "title": "İşsizlik Sigortası Kanunu",
+   "abbr": [
+    "isk"
+   ],
+   "area": "is",
+   "meta": {
+    "number": "4447",
+    "accepted": "25/8/1999",
+    "rgDate": "8/9/1999",
+    "rgNo": "23810",
+    "tertip": 5
+   },
+   "articles": 68,
+   "size": 173306,
+   "hash": "d5bff244ac05837d",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-5953",
+   "no": "5953",
+   "title": "Basın Mesleğinde Çalışanlarla Çalıştıranlar Arasındaki Münasebetlerin Tanzimi Hakkında Kanun",
+   "abbr": [
+    "basinis"
+   ],
+   "area": "is",
+   "meta": {
+    "number": "5953",
+    "accepted": "13/6/1952",
+    "rgDate": "20/6/1952",
+    "rgNo": "8140",
+    "tertip": 3
+   },
+   "articles": 40,
+   "size": 28934,
+   "hash": "123b38392033417d",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-213",
+   "no": "213",
+   "title": "Vergi Usul Kanunu",
+   "abbr": [
+    "vuk"
+   ],
+   "area": "vergi",
+   "meta": {
+    "number": "213",
+    "accepted": "4/1/1961",
+    "rgDate": "10/1/1961",
+    "rgNo": "10703",
+    "tertip": 4
+   },
+   "articles": 476,
+   "size": 552263,
+   "hash": "a2f666ba8bd0b091",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-193",
+   "no": "193",
+   "title": "Gelir Vergisi Kanunu",
+   "abbr": [
+    "gvk"
+   ],
+   "area": "vergi",
+   "meta": {
+    "number": "193",
+    "accepted": "31/12/1960",
+    "rgDate": "6/1/1961",
+    "rgNo": "10700",
+    "tertip": 4
+   },
+   "articles": 259,
+   "size": 454395,
+   "hash": "404095a34445ad29",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-5520",
+   "no": "5520",
+   "title": "Kurumlar Vergisi Kanunu",
+   "abbr": [
+    "kvk"
+   ],
+   "area": "vergi",
+   "meta": {
+    "number": "5520",
+    "accepted": "13/6/2006",
+    "rgDate": "21/6/2006",
+    "rgNo": "26205",
+    "tertip": 5
+   },
+   "articles": 76,
+   "size": 294256,
+   "hash": "2b37925ac3f49a26",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-3065",
+   "no": "3065",
+   "title": "Katma Değer Vergisi Kanunu",
+   "abbr": [
+    "kdvk"
+   ],
+   "area": "vergi",
+   "meta": {
+    "number": "3065",
+    "accepted": "25/10/1984",
+    "rgDate": "2/11/1984",
+    "rgNo": "18563",
+    "tertip": 5
+   },
+   "articles": 114,
+   "size": 190258,
+   "hash": "5c9fb213ae3618df",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-6183",
+   "no": "6183",
+   "title": "Amme Alacaklarının Tahsil Usulü Hakkında Kanun",
+   "abbr": [
+    "aatuhk",
+    "amme"
+   ],
+   "area": "vergi",
+   "meta": {
+    "number": "6183",
+    "accepted": "21/7/1953",
+    "rgDate": "28/7/1953",
+    "rgNo": "8469",
+    "tertip": 3
+   },
+   "articles": 143,
+   "size": 153174,
+   "hash": "d7b079a739b7d12c",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-488",
+   "no": "488",
+   "title": "Damga Vergisi Kanunu",
+   "abbr": [
+    "dvk",
+    "damga"
+   ],
+   "area": "vergi",
+   "meta": {
+    "number": "488",
+    "accepted": "1/7/1964",
+    "rgDate": "11/7/1964",
+    "rgNo": "11751",
+    "tertip": 5
+   },
+   "articles": 41,
+   "size": 102373,
+   "hash": "4a098582201c596f",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-197",
+   "no": "197",
+   "title": "Motorlu Taşıtlar Vergisi Kanunu",
+   "abbr": [
+    "mtv"
+   ],
+   "area": "vergi",
+   "meta": {
+    "number": "197",
+    "accepted": "18/2/1963",
+    "rgDate": "23/2/1963",
+    "rgNo": "11342",
+    "tertip": 5
+   },
+   "articles": 33,
+   "size": 48923,
+   "hash": "45bf5a1ce00fabff",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-1319",
+   "no": "1319",
+   "title": "Emlak Vergisi Kanunu",
+   "abbr": [
+    "emlak"
+   ],
+   "area": "vergi",
+   "meta": {
+    "number": "1319",
+    "accepted": "29/7/1970",
+    "rgDate": "11/8/1970",
+    "rgNo": "13576",
+    "tertip": 5
+   },
+   "articles": 80,
+   "size": 91042,
+   "hash": "8a7a4a7cab2c1601",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-4760",
+   "no": "4760",
+   "title": "Özel Tüketim Vergisi Kanunu",
+   "abbr": [
+    "otv"
+   ],
+   "area": "vergi",
+   "meta": {
+    "number": "4760",
+    "accepted": "6/6/2002",
+    "rgDate": "12/6/2002",
+    "rgNo": "24783",
+    "tertip": 5
+   },
+   "articles": 31,
+   "size": 128740,
+   "hash": "c106be89d767e584",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-1136",
+   "no": "1136",
+   "title": "Avukatlık Kanunu",
+   "abbr": [
+    "avukatlik",
+    "ak"
+   ],
+   "area": "yargi",
+   "meta": {
+    "number": "1136",
+    "accepted": "19/3/1969",
+    "rgDate": "7/4/1969",
+    "rgNo": "13168",
+    "tertip": 5
+   },
+   "articles": 231,
+   "size": 230020,
+   "hash": "fb9d610cc3fc3d9c",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-1512",
+   "no": "1512",
+   "title": "Noterlik Kanunu",
+   "abbr": [
+    "noterlik"
+   ],
+   "area": "yargi",
+   "meta": {
+    "number": "1512",
+    "accepted": "18/1/1972",
+    "rgDate": "5/2/1972",
+    "rgNo": "14090",
+    "tertip": 5
+   },
+   "articles": 239,
+   "size": 200528,
+   "hash": "09648d94fab3cf56",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-2802",
+   "no": "2802",
+   "title": "Hâkimler ve Savcılar Kanunu",
+   "abbr": [
+    "hsk"
+   ],
+   "area": "yargi",
+   "meta": {
+    "number": "2802",
+    "accepted": "24/2/1983",
+    "rgDate": "26/2/1983",
+    "rgNo": "17971",
+    "tertip": 5
+   },
+   "articles": 155,
+   "size": 187111,
+   "hash": "1e25b4b8741e06a0",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-5235",
+   "no": "5235",
+   "title": "Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanun",
+   "abbr": [
+    "5235"
+   ],
+   "area": "yargi",
+   "meta": {
+    "number": "5235",
+    "accepted": "26/9/2004",
+    "rgDate": "7/10/2004",
+    "rgNo": "25606",
+    "tertip": 5
+   },
+   "articles": 64,
+   "size": 55495,
+   "hash": "65d7907da737b75a",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-2797",
+   "no": "2797",
+   "title": "Yargıtay Kanunu",
+   "abbr": [
+    "yargitay"
+   ],
+   "area": "yargi",
+   "meta": {
+    "number": "2797",
+    "accepted": "4/2/1983",
+    "rgDate": "8/2/1983",
+    "rgNo": "17953",
+    "tertip": 5
+   },
+   "articles": 93,
+   "size": 104375,
+   "hash": "b232b25b93e25105",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-2575",
+   "no": "2575",
+   "title": "Danıştay Kanunu",
+   "abbr": [
+    "danistay"
+   ],
+   "area": "yargi",
+   "meta": {
+    "number": "2575",
+    "accepted": "6/1/1982",
+    "rgDate": "20/1/1982",
+    "rgNo": "17580",
+    "tertip": 5
+   },
+   "articles": 139,
+   "size": 101315,
+   "hash": "9aa544fd4755fa0d",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-4787",
+   "no": "4787",
+   "title": "Aile Mahkemelerinin Kuruluş, Görev ve Yargılama Usullerine Dair Kanun",
+   "abbr": [
+    "aile"
+   ],
+   "area": "yargi",
+   "meta": {
+    "number": "4787",
+    "accepted": "9/1/2003",
+    "rgDate": "18/1/2003",
+    "rgNo": "24997",
+    "tertip": 5
+   },
+   "articles": 13,
+   "size": 9614,
+   "hash": "789c04c5ea3e495a",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-2918",
+   "no": "2918",
+   "title": "Karayolları Trafik Kanunu",
+   "abbr": [
+    "ktk",
+    "trafik"
+   ],
+   "area": "diger",
+   "meta": {
+    "number": "2918",
+    "accepted": "13/10/1983",
+    "rgDate": "18/10/1983",
+    "rgNo": "18195",
+    "tertip": 5
+   },
+   "articles": 193,
+   "size": 305931,
+   "hash": "aba2257a3ffbcc98",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  },
+  {
+   "id": "1-5651",
+   "no": "5651",
+   "title": "İnternet Ortamında Yapılan Yayınların Düzenlenmesi ve Bu Yayınlar Yoluyla İşlenen Suçlarla Mücadele Edilmesi Hakkında Kanun",
+   "abbr": [
+    "5651"
+   ],
+   "area": "diger",
+   "meta": {
+    "number": "5651",
+    "accepted": "4/5/2007",
+    "rgDate": "23/5/2007",
+    "rgNo": "26530",
+    "tertip": 5
+   },
+   "articles": 28,
+   "size": 83433,
+   "hash": "4fe3e9c536375960",
+   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "changed": []
+  }
+ ]
+}

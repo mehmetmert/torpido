@@ -1,0 +1,38 @@
+# Herkese açık site deposunda (mehmetmert.github.io) çalışır: Fihrist (legal-index-tr) mevzuat verisi.
+# Her gün tüm kanunlar mevzuat.gov.tr'den yeniden çekilir (≈80 istek, 1 istek/sn). Hash'i değişen kanun
+# yeniden yazılır, feed.json'a "değişti" kaydı düşer. Konsolidasyon gecikmesi için öğleden sonra ikinci tur.
+# Not: Kaynak site yurt dışı IP'lerini engellerse bu iş başarısız olur → yerelde `npm run mevzuat` + publish-site.
+name: Update mevzuat
+
+on:
+  schedule:
+    - cron: '17 3 * * *'
+    - cron: '17 13 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data
+  cancel-in-progress: false
+
+jobs:
+  mevzuat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: node scripts/mevzuat/build.mjs
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- data && [ -z "$(git status --porcelain data)" ]; then echo "değişiklik yok"; exit 0; fi
+          git config user.name "data-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git commit -m "data: mevzuat $(date -u +%FT%TZ)"
+          git pull --rebase
+          git push

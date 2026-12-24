@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YDS, e-YDS, Yökdil, YDT Sınavlara Hazırlık</title>
+<meta name="description" content="7.600+ kelime, açıklamalı sorular, denemeler, kelime oyunları ve her akşam turnuva.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mehmetmert.github.io/torpido/yds/">
+<meta property="og:title" content="YDS, e-YDS, Yökdil, YDT Sınavlara Hazırlık">
+<meta property="og:description" content="7.600+ kelime, açıklamalı sorular, denemeler, kelime oyunları ve her akşam turnuva.">
+<meta property="og:image" content="https://mehmetmert.github.io/torpido/yds/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 17px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: #13203b; background: #fff; }
+  main { max-width: 460px; margin: 0 auto; padding: 32px 20px 40px; text-align: center; }
+  .icon { width: 96px; height: 96px; border-radius: 22px; }
+  h1 { font-size: 26px; line-height: 1.25; margin: 16px 0 8px; }
+  p { margin: 0 0 20px; color: #5b6680; }
+  .btn { display: block; padding: 15px 18px; margin: 0 0 12px; border-radius: 14px; background: #1e6ff0; color: #fff; font-weight: 700; text-decoration: none; }
+  .btn.soon { background: #eef2f9; color: #5b6680; pointer-events: none; }
+  .shot { width: 100%; height: auto; margin-top: 16px; border: 1px solid #e3eaf5; border-radius: 22px; }
+  footer { margin-top: 24px; font-size: 14px; color: #5b6680; }
+  a { color: #1e6ff0; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #0e1222; color: #e9ecf5; } p, footer { color: #9ba3bc; } .btn.soon { background: #20263f; color: #9ba3bc; } .shot { border-color: #2a3150; } a { color: #7fb2ff; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <img class="icon" src="icon.png" alt="">
+  <h1>YDS, e-YDS, Yökdil, YDT Sınavlara Hazırlık</h1>
+  <p>7.600+ kelime, açıklamalı sorular, denemeler, kelime oyunları ve her akşam turnuva.</p>
+  <a class="btn soon" id="ios" aria-disabled="true">iPhone: çok yakında</a>
+  <a class="btn soon" id="android" aria-disabled="true">Android: çok yakında</a>
+  <img class="shot" src="shot.webp" width="720" height="860" alt="Uygulamanın ana sayfası: sınava kalan gün, A'dan Z'ye oyunu ve akşam turnuvası">
+  <footer>Resmî uygulama değildir, ÖSYM ile bağlantısı yoktur.<br><a href="../apps/yds-camp/privacy.html">Gizlilik politikası</a></footer>
+</main>
+<script>
+  // Play yayına girince true yap. App Store durumu kendiliğinden sorulur.
+  var PLAY_LIVE = false;
+  var IOS_ID = '6848338764';
+  function open_(id, text, href) {
+    var a = document.getElementById(id);
+    a.textContent = text; a.href = href; a.className = 'btn'; a.removeAttribute('aria-disabled');
+  }
+  if (PLAY_LIVE) open_('android', 'Google Play’den indir', 'https://play.google.com/store/apps/details?id=com.mstudio.ydscamp');
+  fetch('https://itunes.apple.com/lookup?country=tr&id=' + IOS_ID).then(function (r) { return r.json(); }).then(function (j) {
+    if (j.resultCount) open_('ios', 'App Store’dan indir', 'https://apps.apple.com/tr/app/id' + IOS_ID);
+  }).catch(function () {});
+  // Android telefonda Android düğmesi üstte dursun
+  if (/Android/i.test(navigator.userAgent)) { var i = document.getElementById('ios'); i.parentNode.insertBefore(document.getElementById('android'), i); }
+</script>
+</body>
+</html>

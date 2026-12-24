@@ -1,0 +1,514 @@
+{
+ "schema": 1,
+ "asOf": "2026-12-06",
+ "source": "ÖSYM 2027 yılı sınav takvimi (28.10.2026) — basın özetleriyle karşılaştırıldı (VERIFY)",
+ "sessions": [
+  {
+   "id": "2027-yokdil-1",
+   "group": "yokdil",
+   "label": {
+    "en": "YÖKDİL/1",
+    "tr": "YÖKDİL/1"
+   },
+   "date": "2027-02-28",
+   "apply": {
+    "from": "2027-01-12",
+    "to": "2027-01-20"
+   },
+   "late": {
+    "from": "2027-01-28",
+    "to": "2027-01-28"
+   },
+   "result": "2027-03-26"
+  },
+  {
+   "id": "2027-msu",
+   "group": "msu",
+   "label": {
+    "en": "MSÜ",
+    "tr": "MSÜ"
+   },
+   "date": "2027-03-20",
+   "apply": {
+    "from": "2027-01-13",
+    "to": "2027-02-10"
+   },
+   "late": {
+    "from": "2027-02-16",
+    "to": "2027-02-16"
+   },
+   "result": "2027-04-15"
+  },
+  {
+   "id": "2027-tus-1",
+   "group": "tus",
+   "label": {
+    "en": "TUS 1st term",
+    "tr": "TUS 1. dönem"
+   },
+   "date": "2027-03-27",
+   "apply": {
+    "from": "2027-02-02",
+    "to": "2027-02-10"
+   },
+   "late": {
+    "from": "2027-02-17",
+    "to": "2027-02-17"
+   },
+   "result": "2027-04-22"
+  },
+  {
+   "id": "2027-yds-1",
+   "group": "yds",
+   "label": {
+    "en": "YDS/1",
+    "tr": "YDS/1"
+   },
+   "date": "2027-03-28",
+   "apply": {
+    "from": "2027-02-03",
+    "to": "2027-02-11"
+   },
+   "late": {
+    "from": "2027-02-18",
+    "to": "2027-02-18"
+   },
+   "result": "2027-04-21"
+  },
+  {
+   "id": "2027-ales-1",
+   "group": "ales",
+   "label": {
+    "en": "ALES/1",
+    "tr": "ALES/1"
+   },
+   "date": "2027-04-18",
+   "apply": {
+    "from": "2027-02-24",
+    "to": "2027-03-04"
+   },
+   "late": {
+    "from": "2027-03-17",
+    "to": "2027-03-17"
+   },
+   "result": "2027-05-07"
+  },
+  {
+   "id": "2027-hmgs-1",
+   "group": "hmgs",
+   "label": {
+    "en": "HMGS/1",
+    "tr": "HMGS/1"
+   },
+   "date": "2027-04-25",
+   "apply": {
+    "from": "2027-03-05",
+    "to": "2027-03-17"
+   },
+   "late": {
+    "from": "2027-03-24",
+    "to": "2027-03-24"
+   },
+   "result": "2027-05-14"
+  },
+  {
+   "id": "2027-ags",
+   "group": "ags",
+   "label": {
+    "en": "MEB-AGS",
+    "tr": "MEB-AGS"
+   },
+   "date": "2027-05-08",
+   "apply": {
+    "from": "2027-03-19",
+    "to": "2027-03-29"
+   },
+   "late": {
+    "from": "2027-04-06",
+    "to": "2027-04-06"
+   },
+   "result": "2027-06-11"
+  },
+  {
+   "id": "2027-oabt",
+   "group": "ags",
+   "label": {
+    "en": "ÖABT",
+    "tr": "ÖABT"
+   },
+   "date": "2027-05-09",
+   "apply": {
+    "from": "2027-03-19",
+    "to": "2027-03-29"
+   },
+   "late": {
+    "from": "2027-04-06",
+    "to": "2027-04-06"
+   },
+   "result": "2027-06-11"
+  },
+  {
+   "id": "2027-yks-tyt",
+   "group": "yks",
+   "label": {
+    "en": "YKS – TYT",
+    "tr": "YKS – TYT"
+   },
+   "date": "2027-06-19",
+   "apply": {
+    "from": "2027-02-04",
+    "to": "2027-03-02"
+   },
+   "late": {
+    "from": "2027-03-16",
+    "to": "2027-03-18"
+   },
+   "result": "2027-07-21"
+  },
+  {
+   "id": "2027-yks-ayt",
+   "group": "yks",
+   "label": {
+    "en": "YKS – AYT",
+    "tr": "YKS – AYT"
+   },
+   "date": "2027-06-20",
+   "apply": {
+    "from": "2027-02-04",
+    "to": "2027-03-02"
+   },
+   "late": {
+    "from": "2027-03-16",
+    "to": "2027-03-18"
+   },
+   "result": "2027-07-21"
+  },
+  {
+   "id": "2027-yks-ydt",
+   "group": "yks",
+   "label": {
+    "en": "YKS – YDT",
+    "tr": "YKS – YDT"
+   },
+   "date": "2027-06-20",
+   "apply": {
+    "from": "2027-02-04",
+    "to": "2027-03-02"
+   },
+   "late": {
+    "from": "2027-03-16",
+    "to": "2027-03-18"
+   },
+   "result": "2027-07-21"
+  },
+  {
+   "id": "2027-ales-2",
+   "group": "ales",
+   "label": {
+    "en": "ALES/2",
+    "tr": "ALES/2"
+   },
+   "date": "2027-07-11",
+   "apply": {
+    "from": "2027-05-25",
+    "to": "2027-06-02"
+   },
+   "late": {
+    "from": "2027-06-09",
+    "to": "2027-06-09"
+   },
+   "result": "2027-07-30"
+  },
+  {
+   "id": "2027-dgs",
+   "group": "dgs",
+   "label": {
+    "en": "DGS",
+    "tr": "DGS"
+   },
+   "date": "2027-07-18",
+   "apply": {
+    "from": "2027-05-26",
+    "to": "2027-06-03"
+   },
+   "late": {
+    "from": "2027-06-15",
+    "to": "2027-06-15"
+   },
+   "result": "2027-08-12"
+  },
+  {
+   "id": "2027-yokdil-2",
+   "group": "yokdil",
+   "label": {
+    "en": "YÖKDİL/2",
+    "tr": "YÖKDİL/2"
+   },
+   "date": "2027-07-25",
+   "apply": {
+    "from": "2027-06-08",
+    "to": "2027-06-16"
+   },
+   "late": {
+    "from": "2027-06-23",
+    "to": "2027-06-23"
+   },
+   "result": "2027-08-13"
+  },
+  {
+   "id": "2027-tus-2",
+   "group": "tus",
+   "label": {
+    "en": "TUS 2nd term",
+    "tr": "TUS 2. dönem"
+   },
+   "date": "2027-08-22",
+   "apply": {
+    "from": "2027-07-05",
+    "to": "2027-07-13"
+   },
+   "late": {
+    "from": "2027-07-22",
+    "to": "2027-07-22"
+   },
+   "result": "2027-09-16"
+  },
+  {
+   "id": "2027-kpss-gygk",
+   "group": "kpss",
+   "label": {
+    "en": "KPSS – General Ability & Culture",
+    "tr": "KPSS – Genel Yetenek-Genel Kültür"
+   },
+   "date": "2027-09-12",
+   "apply": {
+    "from": "2027-07-08",
+    "to": "2027-07-19"
+   },
+   "late": {
+    "from": "2027-07-28",
+    "to": "2027-07-29"
+   },
+   "result": "2027-10-13"
+  },
+  {
+   "id": "2027-kpss-alan",
+   "group": "kpss",
+   "label": {
+    "en": "KPSS – Field Knowledge",
+    "tr": "KPSS – Alan Bilgisi"
+   },
+   "date": "2027-09-18",
+   "end": "2027-09-19",
+   "apply": {
+    "from": "2027-07-08",
+    "to": "2027-07-19"
+   },
+   "late": {
+    "from": "2027-07-28",
+    "to": "2027-07-29"
+   },
+   "result": "2027-10-13"
+  },
+  {
+   "id": "2027-hmgs-2",
+   "group": "hmgs",
+   "label": {
+    "en": "HMGS/2",
+    "tr": "HMGS/2"
+   },
+   "date": "2027-09-26",
+   "apply": {
+    "from": "2027-08-10",
+    "to": "2027-08-18"
+   },
+   "late": {
+    "from": "2027-08-25",
+    "to": "2027-08-25"
+   },
+   "result": "2027-10-20"
+  },
+  {
+   "id": "2027-dus",
+   "group": "dus",
+   "label": {
+    "en": "DUS",
+    "tr": "DUS"
+   },
+   "date": "2027-10-24",
+   "apply": {
+    "from": "2027-09-07",
+    "to": "2027-09-15"
+   },
+   "late": {
+    "from": "2027-09-23",
+    "to": "2027-09-23"
+   },
+   "result": "2027-11-18"
+  },
+  {
+   "id": "2027-yds-2",
+   "group": "yds",
+   "label": {
+    "en": "YDS/2",
+    "tr": "YDS/2"
+   },
+   "date": "2027-11-21",
+   "apply": {
+    "from": "2027-10-05",
+    "to": "2027-10-13"
+   },
+   "late": {
+    "from": "2027-10-20",
+    "to": "2027-10-20"
+   },
+   "result": "2027-12-10"
+  },
+  {
+   "id": "2027-ales-3",
+   "group": "ales",
+   "label": {
+    "en": "ALES/3",
+    "tr": "ALES/3"
+   },
+   "date": "2027-11-28",
+   "apply": {
+    "from": "2027-10-12",
+    "to": "2027-10-20"
+   },
+   "late": {
+    "from": "2027-10-27",
+    "to": "2027-10-27"
+   },
+   "result": "2027-12-17"
+  }
+ ],
+ "scoring": {
+  "year": 2026,
+  "source": "Hazırlık sitelerinde yaygın tahmini katsayılar; KPSS ort./ss ÖSYM 2026 KPSS Lisans sayısal bilgiler; ALES varsayım (VERIFY)",
+  "tyt": {
+   "base": 100,
+   "coeffs": {
+    "tr": 3.3,
+    "sos": 3.4,
+    "mat": 3.3,
+    "fen": 3.4
+   }
+  },
+  "yksTyt": {
+   "base": 100,
+   "coeffs": {
+    "tr": 1.32,
+    "sos": 1.36,
+    "mat": 1.32,
+    "fen": 1.36
+   }
+  },
+  "ayt": {
+   "say": {
+    "base": 0,
+    "coeffs": {
+     "mat": 3,
+     "fiz": 2.85,
+     "kim": 3.07,
+     "biy": 3.07
+    }
+   },
+   "ea": {
+    "base": 0,
+    "coeffs": {
+     "mat": 3,
+     "edb": 3,
+     "tar1": 2.8,
+     "cog1": 3.33
+    }
+   },
+   "soz": {
+    "base": 0,
+    "coeffs": {
+     "edb": 3,
+     "tar1": 2.8,
+     "cog1": 3.33,
+     "tar2": 2.91,
+     "cog2": 2.91,
+     "fel": 3,
+     "din": 3.33
+    }
+   },
+   "dil": {
+    "base": 0,
+    "coeffs": {
+     "ydt": 3
+    }
+   }
+  },
+  "kpss": {
+   "stats": {
+    "gy": {
+     "mean": 19.43895,
+     "sd": 8.86348
+    },
+    "gk": {
+     "mean": 20.07724,
+     "sd": 12.15079
+    }
+   },
+   "rho": 0.7,
+   "weights": {
+    "gy": 0.5,
+    "gk": 0.5
+   }
+  },
+  "ales": {
+   "stats": {
+    "say": {
+     "mean": 17,
+     "sd": 11
+    },
+    "soz": {
+     "mean": 25,
+     "sd": 9
+    }
+   },
+   "rho": 0.6,
+   "weights": {
+    "say": {
+     "say": 0.75,
+     "soz": 0.25
+    },
+    "soz": {
+     "say": 0.25,
+     "soz": 0.75
+    },
+    "ea": {
+     "say": 0.5,
+     "soz": 0.5
+    }
+   }
+  },
+  "dgs": {
+   "say": {
+    "base": 100,
+    "coeffs": {
+     "say": 3,
+     "soz": 0.6
+    }
+   },
+   "soz": {
+    "base": 100,
+    "coeffs": {
+     "say": 0.6,
+     "soz": 3
+    }
+   },
+   "ea": {
+    "base": 100,
+    "coeffs": {
+     "say": 1.8,
+     "soz": 1.8
+    }
+   }
+  },
+  "ydsPerCorrect": 1.25
+ }
+}
