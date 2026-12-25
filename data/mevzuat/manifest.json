@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-24T10:23:14.345Z",
+ "generatedAt": "2026-12-25T10:31:10.963Z",
  "areas": [
   {
    "id": "anayasa",
@@ -947,10 +947,12 @@
     "tertip": 5
    },
    "articles": 95,
-   "size": 154007,
-   "hash": "499dcd852e1ba307",
-   "updatedAt": "2026-12-16T14:23:12.124Z",
-   "changed": []
+   "size": 154018,
+   "hash": "f83f56a73b817e6f",
+   "updatedAt": "2026-12-25T10:31:10.963Z",
+   "changed": [
+    "88"
+   ]
   },
   {
    "id": "1-5718",
