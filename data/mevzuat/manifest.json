@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-30T10:44:54.589Z",
+ "generatedAt": "2026-12-31T10:55:00.053Z",
  "areas": [
   {
    "id": "anayasa",
@@ -820,10 +820,12 @@
     "tertip": 5
    },
    "articles": 1031,
-   "size": 485245,
-   "hash": "006a2bad55771344",
-   "updatedAt": "2026-12-16T14:23:12.124Z",
-   "changed": []
+   "size": 485048,
+   "hash": "a9ce4b6b465ecf52",
+   "updatedAt": "2026-12-31T10:55:00.053Z",
+   "changed": [
+    "27"
+   ]
   },
   {
    "id": "1-4722",
@@ -1013,8 +1015,8 @@
    },
    "articles": 445,
    "size": 312081,
-   "hash": "c783d4960570ffbf",
-   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "hash": "f526259dd247882e",
+   "updatedAt": "2026-12-31T10:55:00.053Z",
    "changed": []
   },
   {
@@ -1702,9 +1704,9 @@
     "tertip": 5
    },
    "articles": 76,
-   "size": 294256,
-   "hash": "2b37925ac3f49a26",
-   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "size": 294244,
+   "hash": "fa65292cdfe8ee68",
+   "updatedAt": "2026-12-31T10:55:00.053Z",
    "changed": []
   },
   {
@@ -1723,10 +1725,12 @@
     "tertip": 5
    },
    "articles": 114,
-   "size": 190258,
-   "hash": "5c9fb213ae3618df",
-   "updatedAt": "2026-12-16T14:23:12.124Z",
-   "changed": []
+   "size": 190144,
+   "hash": "a1245ae7fcfd64c6",
+   "updatedAt": "2026-12-31T10:55:00.053Z",
+   "changed": [
+    "17"
+   ]
   },
   {
    "id": "1-6183",
@@ -1830,9 +1834,9 @@
     "tertip": 5
    },
    "articles": 31,
-   "size": 128740,
-   "hash": "c106be89d767e584",
-   "updatedAt": "2026-12-16T14:23:12.124Z",
+   "size": 128712,
+   "hash": "26be0f47b8afd9ac",
+   "updatedAt": "2026-12-31T10:55:00.053Z",
    "changed": []
   },
   {
@@ -2001,9 +2005,11 @@
    },
    "articles": 193,
    "size": 305931,
-   "hash": "aba2257a3ffbcc98",
-   "updatedAt": "2026-12-16T14:23:12.124Z",
-   "changed": []
+   "hash": "818bb8731a25af32",
+   "updatedAt": "2026-12-31T10:55:00.053Z",
+   "changed": [
+    "103"
+   ]
   },
   {
    "id": "1-5651",

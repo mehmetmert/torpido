@@ -2,6 +2,54 @@
  "schema": 1,
  "items": [
   {
+   "at": "2026-12-31T10:55:00.053Z",
+   "id": "1-4721",
+   "no": "4721",
+   "title": "Türk Medeni Kanunu",
+   "changed": [
+    "27"
+   ]
+  },
+  {
+   "at": "2026-12-31T10:55:00.053Z",
+   "id": "1-6100",
+   "no": "6100",
+   "title": "Hukuk Muhakemeleri Kanunu",
+   "changed": []
+  },
+  {
+   "at": "2026-12-31T10:55:00.053Z",
+   "id": "1-5520",
+   "no": "5520",
+   "title": "Kurumlar Vergisi Kanunu",
+   "changed": []
+  },
+  {
+   "at": "2026-12-31T10:55:00.053Z",
+   "id": "1-3065",
+   "no": "3065",
+   "title": "Katma Değer Vergisi Kanunu",
+   "changed": [
+    "17"
+   ]
+  },
+  {
+   "at": "2026-12-31T10:55:00.053Z",
+   "id": "1-4760",
+   "no": "4760",
+   "title": "Özel Tüketim Vergisi Kanunu",
+   "changed": []
+  },
+  {
+   "at": "2026-12-31T10:55:00.053Z",
+   "id": "1-2918",
+   "no": "2918",
+   "title": "Karayolları Trafik Kanunu",
+   "changed": [
+    "103"
+   ]
+  },
+  {
    "at": "2026-12-30T10:44:54.589Z",
    "id": "1-6362",
    "no": "6362",
